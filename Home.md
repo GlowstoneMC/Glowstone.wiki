@@ -14,7 +14,7 @@ In the meantime, visit our IRC at `#glowstone++` on `irc.esper.net`.
 * [[Current Features]]
 * [[How to Help]]
 
-## Using Glowstone
+## Using Glowstone++
 * [[Configuration Guide]]
 * [[Opening Tickets]]
 
