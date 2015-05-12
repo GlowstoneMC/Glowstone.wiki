@@ -1,4 +1,4 @@
-> **Warning:** This wiki page is on the official Glowstone++ wiki. If you got here from another project or fork (such as *Glowstone (Original), Dragonet, etc.*), please note that it applies only to the official version of Glowstone and that we don't provide support or compatibility claims for any other projects.
+> **Warning:** This wiki page is on the official Glowstone++ wiki. If you got here from another project or fork, please note that it applies only to the official version of Glowstone++ and that we don't provide support or compatibility claims for any other projects.
 
 ---
 
