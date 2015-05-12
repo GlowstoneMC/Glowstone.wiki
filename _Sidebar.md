@@ -15,7 +15,7 @@ Contributing:
 * [[Opening Tickets]]
 * [[PR Handling]]
 * [[Code Style]]
-[[Glowstone++ Wiki|Home]]
+* [[Glowstone++ Wiki|Home]]
 
 Using Glowstone++:
 
