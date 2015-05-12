@@ -21,7 +21,7 @@ If you've gone through this page and still can't find the answer to your questio
 
 ### If I use Glowstone, do I still have to follow [the EULA](https://account.mojang.com/documents/minecraft_eula)?
 
-Simply put: **Yes, of course!**
+**No... What makes you say that, JK Yes you still have to follow it!**
 
 Glowstone is a Minecraft server - that is to say, it implements the Minecraft protocol, is designed to work with Minecraft clients, and allows users to play Minecraft with other users. Anyone that plays Minecraft in any capacity or runs a service that works with Minecraft players is required to follow the [Minecraft EULA](https://account.mojang.com/documents/minecraft_eula).
 
