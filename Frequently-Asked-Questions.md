@@ -1,6 +1,6 @@
-This is a list of questions that come up a lot. We hope to be able to provide answers to these oft-asked questions here. If you feel that we're missing a question, you can comment on [ticket #560](https://github.com/GlowstoneMC/Glowstone/issues/560).
+This is a list of questions that come up a lot. We hope to be able to provide answers to these oft-asked questions here. If you feel that we're missing a question, you can submit an issue.
 
-If you've gone through this page and still can't find the answer to your question, you may [create a new ticket](https://github.com/GlowstoneMC/Glowstone/issues/new) with your problem, or [join us on IRC](https://webchat.esper.net/?channels=glowstone) and talk to someone directly. If you decide to do the latter, please remember that people are busy and may take some time to respond.
+If you've gone through this page and still can't find the answer to your question, you may [create a new ticket](https://github.com/GlowstonePlusPlus/GlowstonePlusPlus/issues/new) with your problem, or [join us on IRC](https://webchat.esper.net/?channels=glowstone++) and talk to someone directly. If you decide to do the latter, please remember that people are busy and may take some time to respond.
 
 # Table of contents
 
