@@ -7,7 +7,7 @@ Gameplay features:
 * Crafting
 * Basic block placement/breaking (some known sound issues)
 * Drowning (other damage sources not yet implemented)
-* Simple, basic, world generator (Bukkit plugins can change the generator)
+* Advanced world generator (Bukkit plugins can change the generator)
 * Nether and End support
 * Basic farming support (crops do not grow)
 * Many items functional (such as buckets, mob/player heads, etc)
