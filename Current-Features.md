@@ -11,7 +11,7 @@ Bold features are not in Glowstone, and were addded in Glowstone++
 * All vanilla and Bukkit commands, and **some Spigot commands**
 * **Particle API from Spigot supported**
 * Basic achievement support
-* **More damage support**
+* Damage support (drowning and **suffocation**)
 * **Liquid physics**
 * **Cauldrons**
 * Crafting (shaped, shapeless, and **dynamic**)
