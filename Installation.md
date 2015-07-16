@@ -52,7 +52,7 @@ If you drop it in your current server folder, it will automatically migrate most
 
 >IMPORTANT: Java 7 may not be automatically used in Terminal, follow [these steps](https://gist.github.com/johan/10590467) to check/fix this.
 
-2. Download the latest build of [Glowstone++](http://www.glowstone.net/downloads/).
+2. Download the latest build of [Glowstone++](https://circleci.com/gh/GlowstonePlusPlus/GlowstonePlusPlus/tree/master).
 3. Move the JAR file to your GlowstonePlusPlus folder.
 4. Rename the JAR file to glowstone++.jar
 5. Using a text editor like TextEdit, create a new start script (start.command) to launch the JAR:
