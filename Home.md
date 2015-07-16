@@ -6,7 +6,7 @@ written for [our fork](https://github.com/GlowstonePlusPlus/Glowkit) of the [Buk
 
 More documentation is coming soon, hopefully! Feel free to contribute!
 
-In the meantime, visit our IRC at `#glowstone++` on `irc.esper.net`.
+In the meantime, visit our [Gitter](https://gitter.im/GlowstonePlusPlus/GlowstonePlusPlus).
 
 ## Getting Started
 * [[Installation]]
@@ -19,11 +19,12 @@ In the meantime, visit our IRC at `#glowstone++` on `irc.esper.net`.
 * [[Opening Tickets]]
 
 ## Downloads
-* [Download](http://www.glowstone.net/downloads/)
-* [Changelog](https://github.com/GlowstoneMC/Glowstone/commits/master)
-* [Plugins](http://dev.bukkit.org/bukkit-plugins/)
+* [Download](https://circleci.com/gh/GlowstonePlusPlus/GlowstonePlusPlus/tree/master)
+* [Changelog](https://github.com/GlowstonePlusPlus/GlowstonePlusPlus/commits/master)
+* [Bukkit Plugins](http://dev.bukkit.org/bukkit-plugins/)
+* [Spigot Plugins](https://www.spigotmc.org/resources/categories/bukkit.4/)
 
 ## Developers
-* [Contributing](https://github.com/GlowstoneMC/Glowstone/blob/master/CONTRIBUTING.md)
+* [Contributing](https://github.com/GlowstonePlusPlus/GlowstonePlusPlus/blob/master/CONTRIBUTING.md)
 * [[Code Style]]
 * [[PR Handling]]
