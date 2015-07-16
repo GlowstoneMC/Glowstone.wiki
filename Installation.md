@@ -6,8 +6,8 @@ If you drop it in your current server folder, it will automatically migrate most
 ## Installation
 ### Windows
 
-1. Install Oracle Java/OpenJDK 7 or higher if you don't have it already from here: [Oracle Java](https://www.java.com/en/download/) or [OpenJDK](). (verify Java is installed by running `java -version` in the Command Prompt.)
-2. Download the latest build of [Glowstone](http://www.glowstone.net/downloads/).
+1. Install Oracle Java/OpenJDK 7 or higher if you don't have it already from here: [Oracle Java](https://www.java.com/en/download/) or [OpenJDK](https://jdk8.java.net/download.html). (verify Java is installed by running `java -version` in the Command Prompt.)
+2. Download the latest build of [Glowstone++](https://circleci.com/gh/GlowstonePlusPlus/GlowstonePlusPlus/tree/master).
 3. Move the JAR file to your GlowstonePlusPlus folder.
 4. Rename the JAR file to glowstone++.jar
 5. Using a text editor like Notepad, create a new start script (start.bat) to launch the JAR:  
@@ -48,13 +48,13 @@ If you drop it in your current server folder, it will automatically migrate most
 ### Mac OSX
 **Video Instructions: https://www.youtube.com/watch?v=eriTkJiYsYg**
 
-1. Install Oracle Java 7 or higher if you don't have it already from [here](https://www.java.com/en/download/). (verify Java is installed by running 'java -version' (without the quotes) in the Terminal.)
+1. Install Oracle Java/OpenJDK 7 or higher if you don't have it already from here: [Oracle Java](https://www.java.com/en/download/), or [OpenJDK](https://jdk8.java.net/download.html). (verify Java is installed by running `java --version` in the Terminal.)
 
 >IMPORTANT: Java 7 may not be automatically used in Terminal, follow [these steps](https://gist.github.com/johan/10590467) to check/fix this.
 
-2. Download the latest build of [Glowstone](http://www.glowstone.net/downloads/).
-3. Move the JAR file to your Glowstone folder.
-4. Rename the JAR file to glowstone.jar
+2. Download the latest build of [Glowstone++](http://www.glowstone.net/downloads/).
+3. Move the JAR file to your GlowstonePlusPlus folder.
+4. Rename the JAR file to glowstone++.jar
 5. Using a text editor like TextEdit, create a new start script (start.command) to launch the JAR:
 
     ```bash
