@@ -11,13 +11,17 @@ Bold features are not in Glowstone, and were addded in Glowstone++
 * All vanilla and Bukkit commands, and **some Spigot commands**
 * **Particle API from Spigot supported**
 * Basic achievement support
-* Damage support (drowning and **suffocation**)
+* Damage support (drowning, **suffocation and lightning**)
 * **Liquid physics**
 * **Cauldrons**
 * Crafting (shaped, shapeless, and **dynamic**)
+* **Farming**
+* Random block ticking (**fire spread, ice & snow melting, water freezing, leave decay, cacti & sugar cane growth, mycelium spread, lava ignition, vine spread**)
 * **Redstone**
 * BungeeCord and **LilyPad** support
 * **Titles support**
 * Chests (**double chests**, ender chests, too)
 * **Scoreboards**
 * Item drops, **inventory click logic**
+* Query protocol support (UDP)
+* Remote console support (RCon)
