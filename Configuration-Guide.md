@@ -47,6 +47,7 @@ Used to choose how the default worlds are configured. For advanced world configu
 <tr><td>allow-nether</td><td>boolean</td><td>true</td><td>Whether a Nether is created by default.</td></tr>
 <tr><td>allow-end</td><td>boolean</td><td>true</td><td>Whether an End is created by default.</td></tr>
 <tr><td>keep-spawn-loaded</td><td>boolean</td><td>true</td><td>Whether chunks around world spawns are kept loaded by default.</td></tr>
+<tr><td>populate-anchored-chunks</td><td>boolean</td><td>false</td><td>Whether anchored chunks, like world spawns, are populated as soon as they are loaded. False means that these chunks will wait to be populated until a player loads those chunks for the first time, resulting in a long "Downloading terrain" wait time, and server stutter on first world join.</td></tr>
 </table>
 
 ## folders
