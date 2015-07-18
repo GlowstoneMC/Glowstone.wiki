@@ -3,10 +3,18 @@
 Bold features are not in Glowstone, and were addded in Glowstone++
 
 * 1.8 client/protocol support
-* World support, **advanced generation for normal (with all biomes/structures), the nether, and the end**
+* Op, ban, IP ban, and **improved** whitelist support
+* World support (streaming, saving, loading), **advanced generation for normal (with all biomes/structures), the nether, and the end**
+* **Structure spawning and saving**
+* **Biome grid generation and decoration**
+* 
 * Detection of Bukkit/**Spigot, Sponge, Canary, and Forge plugins/mods**. Bukkit/**Spigot plugins** can be used natively, and **Sponge can be used by using [Bukkit2Sponge](https://github.com/GlowstonePlusPlus/Bukkit2Sponge). Forge support is being worked on.**
 * Weather (**with some fixes**)
 * Lots of blocks and items (**more added**), and **item attribute support**
+* **Enchantments**
+* **Noteblocks and jukeboxes**
+* 
+* Placing blocks, and digging blocks
 * **Entity implementation, however, there are no entities that can spawn**
 * All vanilla and Bukkit commands, and **some Spigot commands**
 * **Particle API from Spigot supported**
@@ -14,14 +22,18 @@ Bold features are not in Glowstone, and were addded in Glowstone++
 * Damage support (drowning, **suffocation and lightning**)
 * **Liquid physics**
 * **Cauldrons**
+* **Item frames**
+* **Flower pots**
+* **Bone meal**
+* **Beds**
 * Crafting (shaped, shapeless, and **dynamic**)
-* **Farming**
+* Farming with **crop growth**
 * Random block ticking (**fire spread, ice & snow melting, water freezing, leave decay, cacti & sugar cane growth, mycelium spread, lava ignition, vine spread**)
 * **Redstone**
 * BungeeCord and **LilyPad** support
 * **Titles support**
-* Chests (**double chests**, ender chests, too)
+* Chests (**double chests**, and ender chests)
 * **Scoreboards**
-* Item drops, **inventory click logic**
+* Item drops, mostly complete inventory support, and **inventory click logic**
 * Query protocol support (UDP)
 * Remote console support (RCon)
