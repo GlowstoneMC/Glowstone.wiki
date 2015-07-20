@@ -7,13 +7,11 @@ Bold features are not in Glowstone, and were addded in Glowstone++
 * World support (streaming, saving, loading), **advanced generation for normal (with all biomes/structures), the nether, and the end**
 * **Structure spawning and saving**
 * **Biome grid generation and decoration**
-* 
 * Detection of Bukkit/**Spigot, Sponge, Canary, and Forge plugins/mods**. Bukkit/**Spigot plugins** can be used natively, and **Sponge can be used by using [Bukkit2Sponge](https://github.com/GlowstonePlusPlus/Bukkit2Sponge). Forge support is being worked on.**
 * Weather (**with some fixes**)
 * Lots of blocks and items (**more added**), and **item attribute support**
 * **Enchantments**
 * **Noteblocks and jukeboxes**
-* 
 * Placing blocks, and digging blocks
 * **Entity implementation, however, there are no entities that can spawn**
 * All vanilla and Bukkit commands, and **some Spigot commands**
@@ -34,6 +32,6 @@ Bold features are not in Glowstone, and were addded in Glowstone++
 * **Titles support**
 * Chests (**double chests**, and ender chests)
 * **Scoreboards**
-* Item drops, mostly complete inventory support, and **inventory click logic**
+* Item drops (**with physics**), mostly complete inventory support, and **inventory click logic**
 * Query protocol support (UDP)
 * Remote console support (RCon)
