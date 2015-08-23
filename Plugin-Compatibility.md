@@ -4,9 +4,9 @@
 
 We're now managing the list of compatible plugins in a spreadsheet, to make contributions easier.
 
-**[Link to the plugin compatibility list itself](http://goo.gl/JH5wwQ)**
+**[Link to the plugin compatibility list itself](https://docs.google.com/spreadsheets/d/11dumpB7MydS_KBWxwosZVnnA3cDPXfsAbEWM9WLmmdI/edit?usp=sharing)**
 
-(And the [submissions form](http://goo.gl/forms/E8b3nmWAZw))
+(And the [submissions form](https://docs.google.com/forms/d/1zCkUzIWRUbB232qBdQ2lqnjuayfGM8ccoTacvJ9RVMI/viewform?usp=send_form))
 
 Keep in mind that any plugin using CraftBukkit (`org.bukkit.craftbukkit`) or Minecraft (`net.minecraft.server`) calls may not work, as these are not in Glowstone.
 Glowstone should have compatibility with all plugins that only use Bukkit calls, although features may not be implemented in Glowstone, yet.
@@ -17,8 +17,8 @@ At the moment of this writing this list is covering a very tiny fraction of the 
 
 There's a few ways to submit entries:
 
- * You can [submit anonymously through this form](http://goo.gl/forms/E8b3nmWAZw) - these get added to the "form responses" sheet which we'll gradually sort.
- * You can get edit access by PMing your email address to 'dx' on irc.
+ * You can [submit anonymously through this form](https://docs.google.com/forms/d/1zCkUzIWRUbB232qBdQ2lqnjuayfGM8ccoTacvJ9RVMI/viewform?usp=send_form) - these get added to the "form responses" sheet which we'll gradually sort.
+ * You can get edit access by PMing your email address to 'g' or 'mastercoms' on irc.
  * If you need to comment on existing entries, you can do `right click -> insert comment` as an anonymous viewer
 
 ## How to add plugins to the list
@@ -29,7 +29,7 @@ There's a few ways to submit entries:
 * Download, install.
 * Test as much functionality as possible out of each plugin
 * Fill the form
-* [Submit issues](https://github.com/GlowstoneMC/Glowstone/wiki/Opening-Tickets) to our tracker if you've found bugs (check for [open issues](https://github.com/SpaceManiac/Glowstone/issues) first)
+* [Submit issues](https://github.com/GlowstonePlusPlus/GlowstonePlusPlus/wiki/Opening-Tickets) to our tracker if you've found bugs (check for [open issues](https://github.com/GlowstonePlusPlus/GlowstonePlusPlus/issues) first)
 
 ## How to decide the "status"
 
