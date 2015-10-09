@@ -36,3 +36,4 @@ Bold features are not in Glowstone, and were addded in Glowstone++
 * Query protocol support (UDP)
 * Remote console support (RCon)
 * TNT
+* Doors
