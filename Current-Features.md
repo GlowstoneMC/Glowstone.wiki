@@ -35,3 +35,4 @@ Bold features are not in Glowstone, and were addded in Glowstone++
 * Item drops (**with physics**), mostly complete inventory support, and **inventory click logic**
 * Query protocol support (UDP)
 * Remote console support (RCon)
+* TNT
