@@ -64,7 +64,7 @@ This error is caused by plugins whose developers refused or were unable to use p
 
 These plugins are often called "impure" plugins, and aren't technically Bukkit plugins at all. They will not work with Glowstone++. You will have to ask the developer of the plugin to add Glowstone++ support, or fix the plugin yourself, if you're able to. This is commonly done using ProtocolLib, which also uses internal Minecraft classes, so it isn't compatible with Glowstone++ either.
 
-You can find more information on the supported plugins [at this wiki page](https://github.com/GlowstoneMC/Glowstone/wiki/Plugin-Compatibility).
+You can find more information on the supported plugins [at this wiki page](https://github.com/GlowstonePlusPlus/GlowstonePlusPlus/wiki/Plugin-Compatibility).
 
 # Bugs & features
 
@@ -74,4 +74,4 @@ Glowstone++ is a completely custom server software - that means that it does not
 
 As Glowstone++ doesn't, and can't, use the relevant Minecraft code for anything it implements, all of the features you'd expect from a Minecraft server must be rewritten from scratch.
 
-As a result, Glowstone++ development is a little slow for some people's tastes, and leaves many new users somewhat confused. While we are working to be a complete Minecraft server replacement, these things take time, and so we encourage you to check out [this wiki page about current features](https://github.com/GlowstoneMC/Glowstone/wiki/Current-Features).
+As a result, Glowstone++ development is a little slow for some people's tastes, and leaves many new users somewhat confused. While we are working to be a complete Minecraft server replacement, these things take time, and so we encourage you to check out [this wiki page about current features](https://github.com/GlowstonePlusPlus/GlowstonePlusPlus/wiki/Current-Features).
