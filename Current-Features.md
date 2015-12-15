@@ -27,7 +27,7 @@ Bold features are not in Glowstone, and were addded in Glowstone++
 * Crafting (shaped, shapeless, and **dynamic**)
 * Farming with **crop growth**
 * Random block ticking (**fire spread, ice & snow melting, water freezing, leave decay, cacti & sugar cane growth, mycelium spread, lava ignition, vine spread**)
-* **Redstone**
+* **Redstone** (Lamps, circuits, repeaters, levers, buttons) 
 * BungeeCord and **LilyPad** support
 * **Titles support**
 * Chests (**double chests**, and ender chests)
