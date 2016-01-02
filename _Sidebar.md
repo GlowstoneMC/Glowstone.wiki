@@ -26,10 +26,3 @@ Using Glowstone++:
 * [[Plugin Compatibility]]
 * [[Library Management]]
 * [[Frequently Asked Questions]]
-
-Contributing:
-
-* [[How to Help]]
-* [[Opening Tickets]]
-* [[PR Handling]]
-* [[Code Style]]
