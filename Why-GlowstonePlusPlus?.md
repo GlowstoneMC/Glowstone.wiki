@@ -2,7 +2,7 @@
 
 Check out our [list of features](https://github.com/GlowstonePlusPlus/GlowstonePlusPlus/wiki/Current-Features). We've added tons of new features and fixed a lot of bugs. We've improved performance in some areas, notably, we fixed some Netty resource leaks, and we've made it so that chunks fully unload. Before, chunks would stay in memory, and Glowstone's memory usage would slowly increase. Now, Glowstone++'s memory usage stays around 500MB.
 
-More plugins will work with Glowstone++, as it supports Glowkit, Bukkit, Spigot, and PaperSpigot plugins natively. It has first class support for Bukkit2Sponge, which adds Sponge plugin support.
+More plugins will work with Glowstone++, as it supports Glowkit, Bukkit, Spigot, and PaperSpigot plugins natively. It also has first class support for Bukkit2Sponge, which adds Sponge plugin support.
 
 The way we develop is different. We prefer faster development, except for versioned long time support releases. This means we'll catch bugs faster in the wild, rather than handling a PR for a long time that might not even find many bugs. Of course, PRs will be reviewed for general code quality, formatting, performance, and security, but we will not expect contributions to be perfect. If you make a reasonable contribution, you will get direct push access to our repo, as guided by our CONTRIBUTING.md
 
