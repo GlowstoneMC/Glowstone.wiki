@@ -1,6 +1,6 @@
 ### Basic list of features
 
-Bold features are not in Glowstone, and were addded in Glowstone++
+Bold features are not in Glowstone, and were added in Glowstone++
 
 * 1.8 client/protocol support
 * Op, ban, IP ban, and **improved** whitelist support
