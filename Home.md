@@ -28,3 +28,4 @@ In the meantime, visit our [Gitter](https://gitter.im/GlowstonePlusPlus/Glowston
 * [Contributing](https://github.com/GlowstonePlusPlus/GlowstonePlusPlus/blob/master/CONTRIBUTING.md)
 * [[Code Style]]
 * [[PR Handling]]
+* [[Run Glowstone in your IDE]]
