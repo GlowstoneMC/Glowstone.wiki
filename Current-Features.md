@@ -37,3 +37,4 @@ Bold features are not in Glowstone, and were added in Glowstone++
 * Remote console support (RCon)
 * TNT
 * Doors (**improved support for 1.8 doors**)
+* **Furnaces**
