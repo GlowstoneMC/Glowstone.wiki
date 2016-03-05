@@ -13,7 +13,7 @@ Bold features are not in Glowstone, and were added in Glowstone++
 * **Enchantments**
 * **Noteblocks and jukeboxes**
 * Placing blocks, and digging blocks
-* **Entity implementation, however, there are no entities that can spawn**
+* **Entity implementation, entity spawn, entity store, and some entity logic**
 * All vanilla and Bukkit commands, and **some Spigot commands**
 * **Particle API from Spigot supported**
 * Basic achievement support
