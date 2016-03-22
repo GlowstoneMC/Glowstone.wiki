@@ -14,8 +14,9 @@ This is a To-Do list for Glowstone++, containing missing features from the lates
 - Implement Mojangson for certain commands ([#238](https://github.com/GlowstoneMC/GlowstonePlusPlus/pull/238))
 - Entity death drops
 - FallingSand entity
-- Absorption/Health Regen ([#208](https://github.com/GlowstoneMC/GlowstonePlusPlus/issues/208))
+- Absorption ([#208](https://github.com/GlowstoneMC/GlowstonePlusPlus/issues/208))
 - \(**Major**\) Boats (1.9 feature)
+- Pistons (technical functionality, Tile Entity, etc.)
 
 ## Inconsistencies and bugs
 
