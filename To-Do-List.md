@@ -23,4 +23,4 @@ This is a To-Do list for Glowstone++, containing missing features from the lates
 
 - You can place blocks at the same location as an entity
 - Inconsistencies with plants and double-plant structures ([#245](https://github.com/GlowstoneMC/GlowstonePlusPlus/pull/245) and [#246](https://github.com/GlowstoneMC/GlowstonePlusPlus/pull/245))
-- Cannot place Sponge or Wet Sponge ([#247](https://github.com/GlowstoneMC/GlowstonePlusPlus/issues/247)
+- Cannot place Sponge or Wet Sponge ([#247](https://github.com/GlowstoneMC/GlowstonePlusPlus/issues/247))
