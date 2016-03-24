@@ -13,6 +13,7 @@ This is a To-Do list for Glowstone++, containing missing features from the lates
 - Command selectors
 - Implement Mojangson for certain commands ([#238](https://github.com/GlowstoneMC/GlowstonePlusPlus/pull/238))
 - Entity death drops
+- \(**Major**\) World Borders
 - FallingSand entity
 - Absorption ([#208](https://github.com/GlowstoneMC/GlowstonePlusPlus/issues/208))
 - \(**Major**\) Boats (1.9 feature)
@@ -21,3 +22,4 @@ This is a To-Do list for Glowstone++, containing missing features from the lates
 ## Inconsistencies and bugs
 
 - You can place blocks at the same location as an entity
+- Inconsistencies with plants and double-plant structures ([#245](https://github.com/GlowstoneMC/GlowstonePlusPlus/pull/245) and [#246](https://github.com/GlowstoneMC/GlowstonePlusPlus/pull/245))
