@@ -14,10 +14,10 @@ This is a To-Do list for Glowstone++, containing missing features from the lates
 - Implement Mojangson for certain commands ([#238](https://github.com/GlowstoneMC/GlowstonePlusPlus/pull/238))
 - Entity death drops
 - \(**Major**\) World Borders
-- FallingSand entity
 - Absorption ([#208](https://github.com/GlowstoneMC/GlowstonePlusPlus/issues/208))
 - \(**Major**\) Boats (1.9 feature)
 - Pistons (technical functionality, Tile Entity, etc.)
+- (\**Major**\) New structures: Igloos & End City (1.9 feature)
 
 ## Inconsistencies and bugs
 
