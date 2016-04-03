@@ -2,7 +2,7 @@
 
 Bold features are not in Glowstone, and were added in Glowstone++
 
-* 1.9 client/protocol support
+* 1.9.2 client/protocol support
 * Op, ban, IP ban, and **improved** whitelist support
 * World support (streaming, saving, loading), **advanced generation for normal (with all biomes/structures), the nether, and the end**
 * **Structure spawning and saving**
