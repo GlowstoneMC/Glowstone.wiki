@@ -15,7 +15,7 @@ Before you even click the new issue button, please ensure...
 
 ### Opening your issue
 
-Everything has checked out and you match all the criteria so it's time to open a new issue. To do this please click [here](https://github.com/GlowstoneMC/Glowstone/issues/new) and you will be taken to the page to open a new issue. 
+Everything has checked out and you match all the criteria so it's time to open a new issue. To do this please click [here](https://github.com/GlowstoneMC/GlowstonePlusPlus/issues/new) and you will be taken to the page to open a new issue. 
 
 **Choose a good title!** Make sure you use a descriptive name for the issue, do not use a title like "thing broke". Instead, title your issue "wooden doors won't open" so that developers can quickly fix your issue. It also cleans up the issue tracker, as duplicate issues will not be opened as often.  
 
@@ -51,25 +51,20 @@ As long as you have checked all of these then you are good to go!
 
 ### Opening your issue
 
-Everything has checked out and you match all the criteria so its time to open a new issue. To do this please click [here](https://github.com/GlowstoneMC/Glowstone/issues/new) and you will be taken to the page to open a new issue. 
+Everything has checked out and you match all the criteria so its time to open a new issue. To do this please click [here](https://github.com/GlowstoneMC/GlowstonePlusPlus/issues/new) and you will be taken to the page to open a new issue. 
 
-1. Make sure you use a useful name for the issue, issues like "I want a thing" or "Thingie needs to be added right now" make it difficult for both the developers to find the issue at a glance and decide if its worth investigating further. Remember that if the developers dont open your issue, it probably wont get added!
-2. Go into detail. When typing in the body of your issue it is of absolutely no use to anybody if you just copy and paste what you have already said in the title and leave it like that, go into as much detail as you can. One thing that is always helpful is to go into detail on how the feature would work, what type of commands would be added? Would you get effects as a side effect? All these things should be explained if possible, along with anything else that may be helpful for everyone to know!
-3. Make sure you preview before submitting. The last thing anybody wants or needs is dodgy markdown making it impossible to read! Just click preview and make sure it looks as good as you planned!
+1. **Make sure you use a useful name for the issue.** Issues like "I want a thing" or "Thingie needs to be added right now" make it difficult for the developers to find the issue at a glance and decide if it's worth investigating further. Remember that if the developers don't look your issue, it probably won't get added!
+2. **Go into detail.** When typing in the body of your issue it is of absolutely no use to anybody if you just copy and paste what you have already said in the title and leave it like that. Go into as much detail as you can. One thing that is always helpful is to go into detail on how the feature would work, what type of commands would be added, would you get effects as a side effect, etc. All of these things should be explained if possible, along with anything else that may be helpful for everyone to know!
+3. **Make sure you preview before submitting.** The last thing anybody wants or needs is dodgy markdown making it impossible to read! Just click preview and make sure it looks as good as you planned!
 
 ### Keeping your issue up to date
 
-It is important that you keep in touch with your issue. Developers may want you to give them more detail as to what you are suggesting, or they might be needing to just confirm something with you. Just check in on it from time to time, and keep an eye for a blue dot on the tray icon at the top of every github page!
+It is important that you keep in touch with your issue. Developers may want you to give them more detail, or they might be needing to just confirm something with you. Just check in on it from time to time, and keep an eye for a blue dot on the tray icon at the top of every GitHub page! Depending on your settings, you may even get email notifications for these updates.
 
-Its also very important that if the bug "Developers" and changes in any way that you post to say so, the more information that the developers get the better!
+It's also very important that you keep us updated on the same issue if the bug changes or if you find out more about it.
 
 ### Closing your issue
 
-Normally you wont need to close your issue. You should only need to close a feature request if you find that you didnt check against all the criteria before and that it has already been added, requested or that its not something glowstone wants.
+Normally you will not need to close your issue, as it will be done by the developers. You should only need to close a feature request if you realize that it is already in Glowstone, or has already been posted as an issue.
 
-More often than not a developer will close the issue "Remotely" when they commit to the project. When the commit is pulled into the main project you will normally get a message similar to this "Developer1 closed this issue from a commit 22 days ago. 'Added Amazing new feature to create random rainbows. Resolves #255' ". In this case the issue has been resolved, and your job here is done!
-
-
-***
-
-I hope that this post has been helpful in getting your bugs and feature request posted, if you have any feedback please feel free to tell the Glowstone++ team.
+Most of the time, a developer will close the issue, either with a commit or manually. When a commit closes an issue, you will normally get a message similar to "mastercoms closed this issue from a commit 22 days ago: 'Added Amazing new feature to create random rainbows. Resolves #255'". A developer may also close an issue if there is a workaround to the issue, with your "bug" being intended. Don't be afraid to speak up if a developer closed an issue wrongly and you feel like it still needs some work. If not, your job is done!
