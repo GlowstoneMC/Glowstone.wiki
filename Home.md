@@ -6,7 +6,7 @@ written for [our fork](https://github.com/GlowstonePlusPlus/Glowkit) of the Pape
 
 More documentation is coming soon, hopefully! Feel free to contribute!
 
-In the meantime, visit our [Gitter](https://gitter.im/GlowstonePlusPlus/GlowstonePlusPlus).
+In the meantime, visit our [Gitter](https://gitter.im/GlowstonePlusPlus/GlowstonePlusPlus), or join us on espernet at `#glowstone`
 
 ## Getting Started
 * [[Installation]]
