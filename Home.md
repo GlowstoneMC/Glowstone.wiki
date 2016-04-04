@@ -21,8 +21,8 @@ In the meantime, visit our [Gitter](https://gitter.im/GlowstonePlusPlus/Glowston
 ## Downloads
 * [Download](https://bamboo.gserv.me/browse/GSPP-SRV/latestSuccessful/artifact/shared/Server-JAR/glowstone%2B%2B-1.9.2-SNAPSHOT.jar)
 * [Changelog](https://github.com/GlowstonePlusPlus/GlowstonePlusPlus/commits/master)
-* [Bukkit Plugins](http://dev.bukkit.org/bukkit-plugins/)
-* [Spigot Plugins](https://www.spigotmc.org/resources/categories/bukkit.4/)
+* [Bukkit Plugins](http://dev.bukkit.org/categories/)
+* [Spigot Plugins](https://www.spigotmc.org/resources/categories/bukkit.4/?order=download_count)
 
 ## Developers
 * [Contributing](https://github.com/GlowstonePlusPlus/GlowstonePlusPlus/blob/master/CONTRIBUTING.md)
