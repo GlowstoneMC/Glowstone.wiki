@@ -1,7 +1,7 @@
 This page documents code style guidelines. For general contributing guidelines, see [CONTRIBUTING.md](https://github.com/SpaceManiac/Glowstone/blob/master/CONTRIBUTING.md).
 
 # Code Guidelines
-* Generally, follow [Oracle](http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html)'s formatting standards ([alt link](http://www.oracle.com/technetwork/java/codeconventions-150003.pdf)).
+* Generally, follow [Google](https://google.github.io/styleguide/javaguide.html) style guidelines.
 * The indentation should solely consist of 4 spaces instead of tabs.
 * No trailing whitespaces for code lines, comments or configuration files.
 * No CRLF line endings, only LF is allowed.
