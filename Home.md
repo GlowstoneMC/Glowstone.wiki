@@ -19,7 +19,7 @@ In the meantime, visit our [Gitter](https://gitter.im/GlowstonePlusPlus/Glowston
 * [[Opening Tickets]]
 
 ## Downloads
-* [Download](https://circleci.com/gh/GlowstonePlusPlus/GlowstonePlusPlus/tree/master)
+* [Download](https://bamboo.gserv.me/browse/GSPP-SRV/latestSuccessful/artifact/shared/Server-JAR/glowstone%2B%2B-1.9.2-SNAPSHOT.jar)
 * [Changelog](https://github.com/GlowstonePlusPlus/GlowstonePlusPlus/commits/master)
 * [Bukkit Plugins](http://dev.bukkit.org/bukkit-plugins/)
 * [Spigot Plugins](https://www.spigotmc.org/resources/categories/bukkit.4/)
