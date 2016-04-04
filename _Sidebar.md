@@ -18,12 +18,3 @@ Contributing:
 * [[Code Style]]
 * [[Glowstone++ Wiki|Home]]
 * [[To-Do List|To-Do List]]
-
-Using Glowstone++:
-
-* [[Installation]]
-* [[Configuration Guide]]
-* [[Current Features]]
-* [[Plugin Compatibility]]
-* [[Library Management]]
-* [[Frequently Asked Questions]]
