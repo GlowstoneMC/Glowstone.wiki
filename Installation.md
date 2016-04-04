@@ -14,7 +14,7 @@ If you drop it in your current server folder, it will automatically migrate most
 
     ```batch
     @echo off  
-    java -Xms256M -Xmx768M -jar glowstone++.jar
+    java -Xms512M -Xmx768M -jar glowstone++.jar
     PAUSE
     ```
 
@@ -32,7 +32,7 @@ If you drop it in your current server folder, it will automatically migrate most
     #!/bin/sh  
     BINDIR=$(dirname "$(readlink -fn "$0")")  
     cd "$BINDIR"  
-    java -Xms256M -Xmx768M -jar glowstone++.jar
+    java -Xms512M -Xmx768M -jar glowstone++.jar
     ```
 6. Open terminal, go to your GlowstonePlusPLus folder and enter this command to give the script execute permissions:
 
@@ -60,7 +60,7 @@ If you drop it in your current server folder, it will automatically migrate most
     ```bash
     #!/bin/bash  
     cd "$( dirname "$0" )"  
-    java -Xms256M -Xmx768M -jar glowstone++.jar
+    java -Xms512M -Xmx768M -jar glowstone++.jar
     ```
 
 6. Open terminal and **type** (not enter) this command to give the script execute permissions:
