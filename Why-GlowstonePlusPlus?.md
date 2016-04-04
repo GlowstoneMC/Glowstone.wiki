@@ -8,7 +8,7 @@ The way we develop is different. We prefer faster development, except for versio
 
 ## I'm coming from Spigot/CraftBukkit/PaperSpigot. Why should I use Glowstone++?
 
-Before we explain the benefits of moving to Glowstone++, we would like to say that Glowstone++ is not complete and you will notice a lot of missing features from moving from your Bukkit-based server. We also do not support nms or craftbukkit code.
+Before we explain the benefits of moving to Glowstone++, we would like to say that Glowstone++ is not complete and you will notice some missing features from moving from your Bukkit-based server. We also do not support nms or craftbukkit code.
 
 Glowstone++ is completely open source. We don't depend on internal Minecraft code, all of it is original. This also means our code is a lot simpler and a lot more optimized in most places than CraftBukkit and Minecraft.
 
