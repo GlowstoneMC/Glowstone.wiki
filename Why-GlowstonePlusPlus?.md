@@ -4,7 +4,7 @@ Check out our [list of features](https://github.com/GlowstonePlusPlus/GlowstoneP
 
 More plugins will work with Glowstone++, as it supports Glowkit, Bukkit, Spigot, and PaperSpigot plugins natively. It also has first class support for Bukkit2Sponge, which adds Sponge plugin support.
 
-The way we develop is different. We prefer faster development, except for versioned long time support releases. This means we'll catch bugs faster in the wild, rather than handling a PR for a long time that might not even find many bugs. Of course, PRs will be reviewed for general code quality, formatting, performance, and security, but we will not expect contributions to be perfect. If you make a reasonable contribution, you will get direct push access to our repo, as guided by our CONTRIBUTING.md
+The way we develop is different. We prefer faster development, except for versioned long time support releases. This means we'll catch bugs faster in the wild, rather than handling a PR for a long time that might not even find many bugs. Of course, PRs will be reviewed for general code quality, formatting, performance, and security, but we will not expect contributions to be perfect. If you make a reasonable contribution, you will get direct push access to our repo, as guided by our CONTRIBUTING.md.
 
 ## I'm coming from Spigot/CraftBukkit/PaperSpigot. Why should I use Glowstone++?
 
