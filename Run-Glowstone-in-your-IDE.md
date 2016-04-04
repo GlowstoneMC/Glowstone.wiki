@@ -1,6 +1,6 @@
 ## The problem
 
-If you try to run Glowstone++ in your IDE, it should work. But you can't type anything into the console.
+When you run Glowstone in your IDE, depending on your configuration, you might not be able to type anything into the console.
 
 ## Why this happens
 
