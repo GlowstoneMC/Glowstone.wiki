@@ -13,6 +13,8 @@ This is a To-Do list for Glowstone++, containing missing features from the lates
 - Command selectors
 - Implement Mojangson for certain commands ([#238](https://github.com/GlowstoneMC/GlowstonePlusPlus/pull/238))
 - Entity death drops
+- Entity sounds
+- \(**Major**\) Particles
 - \(**Major**\) World Borders
 - Absorption ([#208](https://github.com/GlowstoneMC/GlowstonePlusPlus/issues/208))
 - \(**Major**\) Boats (1.9 feature)
