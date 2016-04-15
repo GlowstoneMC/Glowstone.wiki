@@ -19,7 +19,7 @@ This is a To-Do list for Glowstone++, containing missing features from the lates
 - Absorption ([#208](https://github.com/GlowstoneMC/GlowstonePlusPlus/issues/208))
 - \(**Major**\) Boats (1.9 feature)
 - Pistons (technical functionality, Tile Entity, etc.)
-- \(**Major**\) New structures: Igloos & End City (1.9 feature) ([#259](https://github.com/GlowstoneMC/GlowstonePlusPlus/pull/259))
+- \(**Major**\) New structures: Igloos & End City (1.9 feature) ([#265](https://github.com/GlowstoneMC/GlowstonePlusPlus/pull/265))
 
 ## Inconsistencies and bugs
 
