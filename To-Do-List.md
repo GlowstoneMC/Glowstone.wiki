@@ -5,7 +5,6 @@ This is a To-Do list for Glowstone++, containing missing features from the lates
 
 ## Missing Features
 
-- \(**Major**\) Implement the Elytra (1.9 feature)
 - \(**Major**\) Dual Wielding, Shields (1.9 feature)
 - \(**Major**\) Entity AI
 - Mob spawning (automatically) in world
@@ -20,6 +19,7 @@ This is a To-Do list for Glowstone++, containing missing features from the lates
 - \(**Major**\) Boats (1.9 feature)
 - Pistons (technical functionality, Tile Entity, etc.)
 - \(**Major**\) New structures: Igloos & End City (1.9 feature) ([#265](https://github.com/GlowstoneMC/GlowstonePlusPlus/pull/265))
+- \(**Major**\) Horses (and fix the passenger system)
 
 ## Inconsistencies and bugs
 
