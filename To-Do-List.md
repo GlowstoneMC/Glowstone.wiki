@@ -5,21 +5,20 @@ This is a To-Do list for Glowstone++, containing missing features from the lates
 
 ## Missing Features
 
-- \(**Major**\) Dual Wielding, Shields (1.9 feature)
+- \(**Major**\) Dual Wielding, Shields (1.9 feature) - *Requires some re-write of inventory stuff*
 - \(**Major**\) Entity AI
 - Mob spawning (automatically) in world
 - \(**Major**\) Implement remaining 1.8 commands ([#13](https://github.com/GlowstoneMC/GlowstonePlusPlus/issues/13))
 - Command selectors
-- Implement Mojangson for certain commands ([#238](https://github.com/GlowstoneMC/GlowstonePlusPlus/pull/238))
 - Entity death drops
 - Entity sounds
 - \(**Major**\) Particles
 - \(**Major**\) World Borders
 - Absorption ([#208](https://github.com/GlowstoneMC/GlowstonePlusPlus/issues/208))
-- \(**Major**\) Boats (1.9 feature)
+- \(**Major**\) Boats (1.9 feature) - *Requires re-write of the passenger system (WIP by @momothereal)*
 - Pistons (technical functionality, Tile Entity, etc.)
 - \(**Major**\) New structures: Igloos & End City (1.9 feature) ([#265](https://github.com/GlowstoneMC/GlowstonePlusPlus/pull/265))
-- \(**Major**\) Horses (and fix the passenger system)
+- \(**Major**\) Horses (and fix the passenger system) - Currently WIP by @momothereal
 
 ## Inconsistencies and bugs
 
