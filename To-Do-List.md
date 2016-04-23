@@ -19,6 +19,7 @@ This is a To-Do list for Glowstone++, containing missing features from the lates
 - Pistons (technical functionality, Tile Entity, etc.)
 - \(**Major**\) New structures: Igloos & End City (1.9 feature) ([#265](https://github.com/GlowstoneMC/GlowstonePlusPlus/pull/265))
 - \(**Major**\) Horses (and fix the passenger system) - Currently WIP by @momothereal
+- \(**Major**\) Command Blocks
 
 ## Inconsistencies and bugs
 
