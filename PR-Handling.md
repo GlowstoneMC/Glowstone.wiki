@@ -22,8 +22,8 @@ This page describes the process used by Glowstone PR handlers and maintainers to
 * PRs which implement some discrete chunk of a feature (e.g. Cows) but not the whole feature (e.g. all Animals) are acceptable to a degree.
 * PRs which are intended to improve performance should only be accepted if there is evidence they succeed at doing so.
 * PRs which fix bugs are acceptable.
-* PRs which only change whitespace or styling are not accepted.
-    * Styling issues in the master branch are to be brought to the attention of a handler or maintainer, preferably over IRC.
+* PRs which only change whitespace are not accepted.
+    * Whitespace issues in the master branch are to be brought to the attention of a handler or maintainer, preferably over Gitter/IRC.
 * PRs which are inactive for a period of a week, or fail to meet the contributing guidelines within 3 days of their creation, are closed. The submitter may reopen them later.
 * If a PR is determined to be making a change which is not desirable, and the submitter does not wish to change direction, it is closed.
     * WIP PRs that are inactive for longer than 2 months will be closed.
