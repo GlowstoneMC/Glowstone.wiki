@@ -7,7 +7,7 @@ Bold features are not in Glowstone, and were added in Glowstone++
 * World support (streaming, saving, loading), **advanced generation for normal (with all biomes/structures), the nether, and the end**
 * **Structure spawning and saving**
 * **Biome grid generation and decoration**
-* Detection of Bukkit/**Spigot, Sponge, Canary, and Forge plugins/mods**. Bukkit/**Spigot plugins** can be used natively, and **Sponge can be used by using [Bukkit2Sponge](https://github.com/GlowstonePlusPlus/Bukkit2Sponge). Forge Mod Loader has been implemented in a [test branch](https://github.com/GlowstoneMC/GlowstonePlusPlus/pull/1), but Forge support itself is a long way off.**
+* Detection of Bukkit/**Spigot, Sponge, Canary, and Forge plugins/mods**. Bukkit/**Spigot plugins** can be used natively, and **Sponge can be used by using [Bukkit2Sponge](https://github.com/GlowstonePlusPlus/Bukkit2Sponge). Forge Mod Loader has been implemented in a [test branch](https://github.com/GlowstoneMC/GlowstonePlusPlus/pull/1), but Forge support itself is a long way off.** Bukkit/Spigot plugins written in **Kotlin** are supported.
 * Weather (**with some fixes**)
 * Lots of blocks and items (**more added**), and **item attribute support**
 * **Enchantments**
