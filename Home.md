@@ -14,7 +14,7 @@ In the meantime, visit our [Gitter](https://gitter.im/GlowstoneMC/Glowstone), or
 * [[Current Features]]
 * [[How to Help]]
 
-## Using Glowstone++
+## Using Glowstone
 * [[Configuration Guide]]
 * [[Opening Tickets]]
 
