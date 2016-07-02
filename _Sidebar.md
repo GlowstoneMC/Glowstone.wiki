@@ -1,6 +1,6 @@
-[[Glowstone++ Wiki|Home]]
+[[Glowstone Wiki|Home]]
 
-Using Glowstone++:
+Using Glowstone:
 
 * [[Installation]]
 * [[Configuration Guide]]
