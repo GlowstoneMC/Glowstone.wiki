@@ -6,7 +6,12 @@ written for [our fork](https://github.com/GlowstoneMC/Glowkit) of the Paper fork
 
 More documentation is coming soon, hopefully! Feel free to contribute!
 
-In the meantime, chat with us by visiting our [Mattermost](https://mm.gserv.me/) server, [Gitter](https://gitter.im/GlowstoneMC/Glowstone) channel, or join us on espernet at `#glowstone`
+In the meantime, you can chat with us via:
+
+ - our Discord guild: https://discord.gg/TFJqhsC;
+ - our Mattermost server: https://mm.gserv.me;
+ - our Gitter channel: https://gitter.im/GlowstoneMC/Glowstone;
+ - or via IRC on [EsperNet](http://webchat.esper.net/), on the `#glowstone` channel.
 
 ## Getting Started
 * [[Installation]]
