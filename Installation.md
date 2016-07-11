@@ -65,13 +65,13 @@ If you drop it in your current server folder, it will automatically migrate most
 
 6. Open terminal, to change current directory type `cd` and drag and drop the GlowstonePlusPlus folder into terminal window.
 
-At this point it should look like this:
+    At this point it should look like this:
 
     ```bash
     cd /Users/YourName/Desktop/GlowstonePlusPlus   
     ```
 
-If you think that, that is correct press enter and move to the next step.
+    If you think that, that is correct press enter and move to the next step.
 
 7. Just **type** (do not enter!) this command to give the script execute permissions:
 
