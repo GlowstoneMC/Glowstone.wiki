@@ -11,7 +11,7 @@ If you've gone through this page and still can't find the answer to your questio
     1. [Unsupported major.minor version](#unsupported-majorminor-version)
     1. [java.lang.ClassNotFoundException: net.minecraft.server or org.bukkit.craftbukkit](#javalangclassnotfoundexception-netminecraftserver-or-orgbukkitcraftbukkit)
 * [Bugs & features](#bugs-&-features)
-    1. [[Insert feature here] doesn't work!](#insert-feature-here-doesnt-work!)
+    1. [[Insert feature here] doesn't work!](#insert-feature-here-doesnt-work)
 
 # Legal stuff
 
