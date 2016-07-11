@@ -63,14 +63,24 @@ If you drop it in your current server folder, it will automatically migrate most
     java -Xms512M -Xmx768M -jar glowstone++.jar
     ```
 
-6. Open terminal and **type** (not enter) this command to give the script execute permissions:
+6. Open terminal, to change current directory type `cd` and drag and drop the GlowstonePlusPlus folder into terminal window.
+
+At this point it should look like this:
+
+    ```bash
+    cd /Users/YourName/Desktop/GlowstonePlusPlus   
+    ```
+
+If you think that, that is correct press enter and move to the next step.
+
+7. Just **type** (do not enter!) this command to give the script execute permissions:
 
     ```bash
     chmod a+x
     ```
 
-7. Drag start.command into the Terminal window. Confirm there is a space between chmod a+x and the start.command path.
-8. Double click the start.command file to start the server.
+8. Drag start.command into the Terminal window. Confirm there is a space between chmod a+x and the start.command path.
+9. Double click the start.command file to start the server.
 
 ## After thoughts
 If you can't access your server from your IP, make sure you have port forwarded or used a UPnP port mapper to allow incoming connections to your server.  
