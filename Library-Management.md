@@ -1,6 +1,6 @@
 This page contains instructions on how to use plugins that depend on external libraries.
 
-**Note: Glowstone++ now includes the MySQL and Sqlite libraries with no additional configuration.**
+**Note: Glowstone now includes the MySQL and Sqlite libraries with no additional configuration.**
 
 The 'right' method to handle libraries has not been decided yet, see issue [#143](https://github.com/GlowstoneMC/Glowstone/issues/143) for more details. The instructions here are considered a workaround (this may change in the future).
 
