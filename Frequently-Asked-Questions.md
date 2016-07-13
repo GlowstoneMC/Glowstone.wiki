@@ -62,7 +62,7 @@ org.bukkit.plugin.InvalidPluginException: java.lang.NoClassDefFoundError: net/mi
 
 This error is caused by plugins whose developers refused or were unable to use pure Bukkit classes when writing their plugins, and instead used CraftBukkit or internal Minecraft classes to achieve the functionality they needed.
 
-These plugins are often called "impure" plugins, and aren't technically Bukkit plugins at all. They will not work with Glowstone++. You will have to ask the developer of the plugin to add Glowstone++ support, or fix the plugin yourself, if you're able to. This is commonly done using ProtocolLib, which also uses internal Minecraft classes, so it isn't compatible with Glowstone++ either.
+These plugins are often called "impure" plugins, and aren't technically Bukkit plugins at all. They will not work with Glowstone. You will have to ask the developer of the plugin to add Glowstone support, or fix the plugin yourself, if you're able to. This is commonly done using ProtocolLib, which also uses internal Minecraft classes, so it isn't compatible with Glowstone either.
 
 You can find more information on the supported plugins [at this wiki page](https://github.com/GlowstonePlusPlus/GlowstonePlusPlus/wiki/Plugin-Compatibility).
 
@@ -70,8 +70,8 @@ You can find more information on the supported plugins [at this wiki page](https
 
 ### [Insert feature here] doesn't work!
 
-Glowstone++ is a completely custom server software - that means that it does not use any of the Minecraft code. CraftBukkit (commonly known as Bukkit) heavily used internal Minecraft code for a lot of the things that it does.
+Glowstone is a completely custom server software - that means that it does not use any of the Minecraft code. CraftBukkit (commonly known as Bukkit) heavily used internal Minecraft code for a lot of the things that it does.
 
-As Glowstone++ doesn't, and can't, use the relevant Minecraft code for anything it implements, all of the features you'd expect from a Minecraft server must be rewritten from scratch.
+As Glowstone doesn't, and can't, use the relevant Minecraft code for anything it implements, all of the features you'd expect from a Minecraft server must be rewritten from scratch.
 
-As a result, Glowstone++ development is a little slow for some people's tastes, and leaves many new users somewhat confused. While we are working to be a complete Minecraft server replacement, these things take time, and so we encourage you to check out [this wiki page about current features](https://github.com/GlowstonePlusPlus/GlowstonePlusPlus/wiki/Current-Features).
+As a result, Glowstone development is a little slow for some people's tastes, and leaves many new users somewhat confused. While we are working to be a complete Minecraft server replacement, these things take time, and so we encourage you to check out [this wiki page about current features](https://github.com/GlowstonePlusPlus/GlowstonePlusPlus/wiki/Current-Features).
