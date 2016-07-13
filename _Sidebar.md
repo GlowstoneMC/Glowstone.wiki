@@ -16,6 +16,6 @@ Contributing:
 * [[Opening Tickets]]
 * [[PR Handling]]
 * [[Code Style]]
-* [[Glowstone++ Wiki|Home]]
+* [[Glowstone Wiki|Home]]
 * [[To-Do List|To-Do List]]
 * [[Misc]]
