@@ -1,17 +1,10 @@
 Welcome to the Glowstone wiki! 
  
-Glowstone is a lightweight, from scratch, open source
-[Minecraft](http://minecraft.net) server written in Java that supports plugins
-written for [our fork](https://github.com/GlowstoneMC/Glowkit) of the Paper fork of the Spigot fork of the [Bukkit](http://bukkit.org) API. To learn more, read the [README](https://github.com/GlowstoneMC/Glowstone/blob/master/README.md).
+Glowstone is a fast, customizable and compatible open source [Minecraft](http://minecraft.net) server written in Java that supports [Bukkit](https://spigotmc.org) plugins. Glowstone's code is completely from scratch, so some Bukkit plugins that use Mojang code will not work, though. 
 
-More documentation is coming soon, hopefully! Feel free to contribute!
+This wiki documents Glowstone for server owners and developers. If you are someone that plays on a server powered by Glowstone, you may find [our website](https://glowstone.net) more interesting.
 
-In the meantime, you can chat with us via:
-
- - our Discord guild: https://discord.gg/TFJqhsC;
- - our Mattermost server: https://mm.gserv.me;
- - our Gitter channel: https://gitter.im/GlowstoneMC/Glowstone;
- - or via IRC on [EsperNet](http://webchat.esper.net/), on the `#glowstone` channel.
+If you need help with something or if the wiki can't answer your question, you can chat with us via [our Discord guild](https://discord.gg/TFJqhsC), or if you're more of an IRC guy, on `#glowstone` at Espernet.
 
 ## Getting Started
 * [[Installation]]
