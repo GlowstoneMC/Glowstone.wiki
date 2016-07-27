@@ -1,9 +1,18 @@
 # Glowstone Installation
 
 Installing Glowstone is as easy as installing any other server software.
-If you drop it in your current server folder, it will automatically migrate most settings to Glowstone.
+If you drop and run the jar in your current server folder, it will automatically migrate most settings to Glowstone.
 
-## Installation
+##Install Java
+Install [Oracle Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) (recommended). If you're running a Linux distro, look into installing Oracle Java through your package manager before using these downloads. But, if you really don't want Oracle Java, you can use [OpenJDK](http://openjdk.java.net/install/).
+
+Confirm that you have Java 8 by running `java -version` in your system's command prompt/terminal. You should see something like `version "1.8.0_92"` at the top. As long as it includes 1.8, you're good.
+
+If you installed Java 8 on macOS, but `java -version` is showing an older version, run
+```bash
+sudo mv /usr/bin/java /usr/bin/java-1.6
+sudo ln -s '/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home/bin/java' /usr/bin/java
+```
 ### Windows
 
 1. Install Oracle Java/OpenJDK 8 or higher if you don't have it already from here: [Oracle Java](https://www.java.com/en/download/) or [OpenJDK](https://jdk8.java.net/download.html). (verify Java is installed by running `java -version` in the Command Prompt.) Oracle Java might give better performance.
