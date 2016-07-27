@@ -15,7 +15,7 @@ sudo ln -s '/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home/bin
 
 ## Install Glowstone
 
-1. Download the latest build of [Glowstone](https://bamboo.gserv.me/browse/GSPP-SRV/latestSuccessful/artifact/shared/Server-JAR/glowstone%2B%2B-1.9.4-SNAPSHOT.jar)
+1. Download the latest build of [Glowstone](https://bamboo.gserv.me/browse/GSPP-SRV/latestSuccessful/artifact/shared/Server-JAR/glowstone%2B%2B-1.9.4-SNAPSHOT.jar).
 2. Move the jar file to your server folder. If you drop and run the jar in your current server folder, it will automatically migrate most settings to Glowstone.
 3. Rename the jar file to `glowstone.jar`.
 
