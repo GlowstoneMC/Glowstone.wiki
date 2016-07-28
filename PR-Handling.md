@@ -1,8 +1,8 @@
-This page describes the process used by Glowstone PR handlers and maintainers to manage pull requests. For guidelines on creating your own pull requests, see [CONTRIBUTING.md](https://github.com/GlowstoneMC/Glowstone/blob/master/CONTRIBUTING.md) and [[Code Style]].
+This page describes the process used by Glowstone PR handlers and maintainers to manage pull requests. For guidelines on creating your own pull requests, see [CONTRIBUTING.md](https://github.com/GlowstoneMC/Glowstone/blob/master/.github/CONTRIBUTING.md) and [[Code Style]].
 
 **How the process is meant to go:**
 
-1. A PR is opened according to the guidelines in [CONTRIBUTING.md](https://github.com/GlowstoneMC/Glowstone/blob/master/CONTRIBUTING.md).
+1. A PR is opened according to the guidelines in [CONTRIBUTING.md](https://github.com/GlowstoneMC/Glowstone/blob/master/.github/CONTRIBUTING.md).
 2. The PR is assigned to one of the PR handlers (self-assigned or by a higher up).
 3. The assigned handler and other community members provide feedback on the PR.
 4. More commits are pushed to the PR as work is done.
