@@ -40,11 +40,3 @@ This page describes the process used by Glowstone PR handlers and maintainers to
 
 **Standard model for review**
 ![review](http://i.imgur.com/BUvBQN4.png)
-
-**Other states**
-- ![merge](http://i.turt2live.com/kFIJ.png) The pull request cannot be merged, the author should rebase the PR.
-- ![chang](http://i.turt2live.com/fXAG.png) The pull request has had a commit.
-- ![forma](http://i.turt2live.com/f3aV.png) The pull request is near-impossible to review, see [[Code Style]].
-- ![furth](http://i.turt2live.com/XVb8.png) The pull request is too complex or requires additional review from a maintainer.
-- ![onhol](http://i.turt2live.com/4P1a.png) The pull request is waiting for something. See recent comments for more information
-- ![expir](http://i.turt2live.com/PDTT.png) The pull request is no longer relevant or is inactive. A maintainer has been asked to close the PR.
