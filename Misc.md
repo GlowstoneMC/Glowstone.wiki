@@ -1,5 +1,5 @@
 # Misc/Tips
-Glowstone uses [Lombok](https://projectlombok.org/download.html), a pre-processor for its code. If you are using Eclipse, you will need to install it.
+Glowstone uses [Lombok](https://projectlombok.org/download.html), a pre-processor for its code. If you are using an IDE, such as Eclipse or IntelliJ IDEA, you will need to install a Lombok plugin.
 
 The permission structure for the files is as follows:
  * Directories have the permission 744
