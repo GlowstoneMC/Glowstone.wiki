@@ -5,7 +5,7 @@ Using Glowstone:
 * [[Installation]]
 * [[Configuration Guide]]
 * [[Current Features]]
-* [[Why GlowstonePlusPlus?]]
+* [[Why Glowstone]]
 * [[Plugin Compatibility]]
 * [[Library Management]]
 * [[Frequently Asked Questions]]
