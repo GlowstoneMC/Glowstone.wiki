@@ -15,9 +15,8 @@ sudo ln -s '/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home/bin
 
 ## Install Glowstone
 
-1. Download the latest build of [Glowstone](https://bamboo.gserv.me/browse/GSPP-SRV/latestSuccessful/artifact/shared/Server-JAR/glowstone%2B%2B-1.9.4-SNAPSHOT.jar).
+1. Download the latest build of [Glowstone](https://bamboo.gserv.me/browse/GSPP-SRV/latest/artifact/shared/Version-Independent-Server-JAR/glowstone.jar).
 2. Move the jar file to your server folder. If you drop and run the jar in your current server folder, it will automatically migrate most settings to Glowstone.
-3. Rename the jar file to `glowstone.jar`.
 
 ### Windows
 Using a text editor like Notepad, create a new start script named `start.bat` to launch the jar file:  
@@ -82,11 +81,11 @@ Drag start.command into the Terminal window. Confirm there is a space between `c
 Finally, double click the `start.command` file to start the server.
 
 ## After thoughts
-If you have any trouble setting up, we would be happy to help you on the [forums](https://forums.glowstone.net/). Otherwise, congratulations(!) you've just installed Glowstone!
+If you have any trouble setting up, we would be happy to help you on the [forums](https://forums.glowstone.net/), [Discord](https://discord.gg/TFJqhsC), or [IRC](https://webchat.esper.net/?nick=webchat-.....&channels=glowstone&prompt=0). Otherwise, congratulations! You've just installed Glowstone!
 
 * If you can't access your server from your public IP, make sure you have [port forwarded](http://portforward.com/english/applications/port_forwarding/Minecraft_Server/) or used a UPnP port mapper to allow incoming connections to your server.
-* For server issues, [create an issue](https://github.com/GlowstoneMC/Glowstone/wiki/Opening-Tickets) on Github.  
+* For server issues or suggestions, [create an issue](https://github.com/GlowstoneMC/Glowstone/wiki/Opening-Tickets) on Github.  
 * By default, all configuration files are in the `config` folder.
 
 ## Plugins
-Most [Bukkit](http://dev.bukkit.org/bukkit-plugins/), [Spigot](https://www.spigotmc.org/resources/categories/bukkit.4/) and [Paper](https://aquifermc.org/resources/) plugins will work on Glowstone. Only plugins that use Paper-Server, Spigot-Server, CraftBukkit or Minecraft code will not work, unless they are designed to fail gracefully. [Read more](https://github.com/GlowstoneMC/Glowstone/wiki/Plugin-Compatibility).
+Most [Bukkit](http://dev.bukkit.org/bukkit-plugins/), [Spigot](https://www.spigotmc.org/resources/categories/bukkit.4/) and [Paper](https://aquifermc.org/resources/categories/server-plugins.2/) plugins will work on Glowstone. Only plugins that use Paper-Server, Spigot-Server, CraftBukkit or Minecraft code will not work, unless they are designed to fail gracefully. [Read more](https://github.com/GlowstoneMC/Glowstone/wiki/Plugin-Compatibility).
