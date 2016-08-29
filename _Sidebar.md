@@ -13,9 +13,8 @@ Using Glowstone:
 Contributing:
 
 * [[How to Help]]
-* [[Opening Tickets]]
-* [[PR Handling]]
-* [[Code Style]]
-* [[Glowstone Wiki|Home]]
-* [[To-Do List]]
 * [[Setting Up]]
+* [[To-Do List]]
+* [[Code Style]]
+* [Contributing](https://github.com/GlowstonePlusPlus/GlowstonePlusPlus/blob/master/CONTRIBUTING.md)
+* [[PR Handling]]
