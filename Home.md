@@ -21,7 +21,7 @@ If you need help with something or if the wiki can't answer your question, you c
 ## Downloads
 * [Download](https://bamboo.gserv.me/browse/GSPP-SRV/latest/artifact/shared/Version-Independent-Server-JAR/glowstone.jar)
 * [Changelog](https://github.com/GlowstoneMC/Glowstone/commits/master)
-* [Bukkit Plugins](http://dev.bukkit.org/categories/)
+* [Bukkit Plugins](https://dev.bukkit.org/categories/)
 * [Spigot Plugins](https://www.spigotmc.org/resources/categories/bukkit.4/?order=download_count)
 * [PaperSpigot Plugins](https://aquifermc.org/resources/categories/server-plugins.2/?order=download_count)
 
