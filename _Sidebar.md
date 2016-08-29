@@ -1,14 +1,18 @@
-[[Glowstone Wiki|Home]]
+[[Home]]
+
+Getting Started:
+
+* [[Installation]]
+* [[Why Glowstone]]
+* [[Current Features]]
+* [[Frequently Asked Questions]]
 
 Using Glowstone:
 
-* [[Installation]]
 * [[Configuration Guide]]
-* [[Current Features]]
-* [[Why Glowstone]]
 * [[Plugin Compatibility]]
+* [[Opening Tickets]]
 * [[Library Management]]
-* [[Frequently Asked Questions]]
 
 Contributing:
 
