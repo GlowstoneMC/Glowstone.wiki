@@ -32,7 +32,7 @@ Make sure you select `All Files` as the file type in the save window.
 Finally, double click the `start.bat` file.
 
 ### GNU/Linux
-Using a text editor like gedit, mousepad, Atom, Sublime Text, nano, vim, or emacs, create a new start script named `start.sh` to launch the jar file:
+Using a text editor like gedit, mousepad, Atom, Sublime Text, nano, vi(m) or emacs, create a new start script named `start.sh` to launch the jar file:
 
 ```bash
 #!/bin/sh  
