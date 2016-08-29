@@ -1,9 +1,9 @@
 ### Basic list of features
 
-Bold features are not in Glowstone, and were added in Glowstone++
+Bold features are not in Glowstone, and were added in Glowstone
 
-* **1.10.2** client/protocol support
-* Op, ban, IP ban, and **improved** whitelist support
+* 1.10.2 client/protocol support
+* Op, ban, IP ban, and whitelist support
 * World support (streaming, saving, loading), **advanced generation for normal (with all biomes/structures), the nether, and the end**
 * **Structure spawning and saving**
 * **Biome grid generation and decoration**
@@ -39,3 +39,79 @@ Bold features are not in Glowstone, and were added in Glowstone++
 * Doors (**improved support for 1.8 doors**)
 * **Furnaces**
 * **Durability**
+
+* Items
+    * Tile entities
+    * Blocks
+    * Block state
+    * Food
+    * Tools and durability
+    * Custom items and blocks
+* Commands
+    * Default Bukkit commands improved
+    * New commands
+        * `/color`
+        * `/summon`
+        * `/teleport`
+        * `/tellraw`
+        * `/title`
+* Achievements and statistics (incomplete)
+* Dispensers and incomplete dropper
+* Entities
+    * General entity storage and display
+    * Passive mobs
+    * Monsters
+    * Entity death (no drops)
+* Generator
+    * Biome grid
+    * Decorators
+    * Structures
+    * Objects
+        * Trees
+    * Nether, world and superflat support
+    * Incomplete End support
+    * Noise
+        * Simplex
+        * Perlin
+* Inventory
+    * Item drops
+    * Crafting
+        * Brewing
+        * Anvil
+        * Crafting
+            * Banners
+            * Fireworks
+            * Dyes
+        * Enchanting
+    * Chests
+        * Normal
+        * Double
+        * Ender
+    * Spawn eggs
+    * Skulls
+    * Horse inventory
+    * Player inventory
+    * Click/drag logic
+    * Basic offhand support
+    * Partial map support
+* IO
+    * Anvil
+    * Mojangson
+    * NBT
+* Scoreboard
+* Player data
+    * Op
+    * Bans
+    * Whitelist
+    * UUID
+    * Universal skin support
+* Metrics
+* Library management
+* Configuration
+* Incomplete 1.8 text message support
+* Game rules
+* Server icon
+* Effects
+    * Particles
+    * Sounds
+    * Other effects
