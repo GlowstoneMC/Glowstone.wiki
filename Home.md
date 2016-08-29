@@ -25,7 +25,11 @@ If you need help with something or if the wiki can't answer your question, you c
 
 ## Contributors
 * [[How to Help]]
+* [[To-Do List]]
+* [[Run Glowstone in your IDE]]
+* [[Setting Up]]
 * [Contributing](https://github.com/GlowstonePlusPlus/GlowstonePlusPlus/blob/master/CONTRIBUTING.md)
 * [[Code Style]]
 * [[PR Handling]]
-* [[Run Glowstone in your IDE]]
+
+
