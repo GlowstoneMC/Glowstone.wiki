@@ -4,7 +4,7 @@ Glowstone is a fast, customizable and compatible open source [Minecraft](http://
 
 This wiki documents Glowstone for server owners and developers. If you are someone that plays on a server powered by Glowstone, you may find [our website](https://glowstone.net) more interesting.
 
-If you need help with something or if the wiki can't answer your question, you can chat with us via [our Discord guild](https://discord.gg/TFJqhsC), or if you're more of an IRC guy, on `#glowstone` at Espernet.
+If you need help with something or if the wiki can't answer your question, you can chat with us via [our Discord guild](https://discord.gg/TFJqhsC), or if you're more of an IRC person, on `#glowstone` at Espernet.
 
 ## Getting Started
 * [[Installation]]
