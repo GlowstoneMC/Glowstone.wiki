@@ -1,3 +1,10 @@
+# Running Glowstone in your IDE
+When you run Glowstone in your IDE, depending on your configuration, you might not be able to type anything into the console.
+
+This happens because of the library jline. This library thinks the console of your IDE isn't supported.
+
+Just add to the VM options / parameters the parameter `-Djline.terminal=jline.UnsupportedTerminal`. Then it should work.
+
 # Misc/Tips
 Glowstone uses [Lombok](https://projectlombok.org/download.html), a pre-processor for its code. If you are using an IDE, such as Eclipse or IntelliJ IDEA, you will need to install a Lombok plugin.
 
