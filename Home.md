@@ -10,26 +10,27 @@ If you need help with something or if the wiki can't answer your question, you c
 * [[Installation]]
 * [[Why Glowstone]]
 * [[Current Features]]
+* [[Frequently Asked Questions]]
 
 ## Using Glowstone
 * [[Configuration Guide]]
 * [[Plugin Compatibility]]
 * [[Opening Tickets]]
+* [[Library Management]]
 
 ## Downloads
 * [Download](https://bamboo.gserv.me/browse/GSPP-SRV/latest/artifact/shared/Version-Independent-Server-JAR/glowstone.jar)
 * [Changelog](https://github.com/GlowstoneMC/Glowstone/commits/master)
 * [Bukkit Plugins](http://dev.bukkit.org/categories/)
 * [Spigot Plugins](https://www.spigotmc.org/resources/categories/bukkit.4/?order=download_count)
-* [PaperSpigot plugins](https://aquifermc.org/resources/categories/server-plugins.2/?order=download_count)
+* [PaperSpigot Plugins](https://aquifermc.org/resources/categories/server-plugins.2/?order=download_count)
 
-## Contributors
+## Contributing
 * [[How to Help]]
-* [[To-Do List]]
-* [[Run Glowstone in your IDE]]
 * [[Setting Up]]
-* [Contributing](https://github.com/GlowstonePlusPlus/GlowstonePlusPlus/blob/master/CONTRIBUTING.md)
+* [[To-Do List]]
 * [[Code Style]]
+* [Contributing](https://github.com/GlowstonePlusPlus/GlowstonePlusPlus/blob/master/CONTRIBUTING.md)
 * [[PR Handling]]
 
 
