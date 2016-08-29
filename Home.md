@@ -8,21 +8,23 @@ If you need help with something or if the wiki can't answer your question, you c
 
 ## Getting Started
 * [[Installation]]
-* [[Plugin Compatibility]]
+* [[Why Glowstone]]
 * [[Current Features]]
-* [[How to Help]]
 
 ## Using Glowstone
 * [[Configuration Guide]]
+* [[Plugin Compatibility]]
 * [[Opening Tickets]]
 
 ## Downloads
-* [Download](https://bamboo.gserv.me/browse/GSPP-SRV/latestSuccessful/artifact/shared/Server-JAR/glowstone%2B%2B-1.9.4-SNAPSHOT.jar)
+* [Download](https://bamboo.gserv.me/browse/GSPP-SRV/latest/artifact/shared/Version-Independent-Server-JAR/glowstone.jar)
 * [Changelog](https://github.com/GlowstoneMC/Glowstone/commits/master)
 * [Bukkit Plugins](http://dev.bukkit.org/categories/)
 * [Spigot Plugins](https://www.spigotmc.org/resources/categories/bukkit.4/?order=download_count)
+* [PaperSpigot plugins](https://aquifermc.org/resources/categories/server-plugins.2/?order=download_count)
 
-## Developers
+## Contributors
+* [[How to Help]]
 * [Contributing](https://github.com/GlowstonePlusPlus/GlowstonePlusPlus/blob/master/CONTRIBUTING.md)
 * [[Code Style]]
 * [[PR Handling]]
