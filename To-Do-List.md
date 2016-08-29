@@ -1,7 +1,7 @@
 # To-Do List
-This is a To-Do list for Glowstone++, containing missing features from the latest Minecraft version, as well as the bugs that need to be addressed. Feel free to add elements to the list if you feel they need to be addressed. If you are working on one of the features/bugs, please add your issue/PR number for reference.
+This is a to-do list for Glowstone, containing missing features from the latest Minecraft version, as well as the bugs that need to be addressed. Feel free to add elements to the list if you feel they need to be addressed. If you are working on one of the features/bugs, please add your issue/PR number for reference.
 
-*This list is still Work-in-Progress!*
+*This list is still a work in progress!*
 
 ## Missing Features
 
