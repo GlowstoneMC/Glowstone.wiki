@@ -17,5 +17,5 @@ Contributing:
 * [[PR Handling]]
 * [[Code Style]]
 * [[Glowstone Wiki|Home]]
-* [[To-Do List|To-Do List]]
-* [[Misc]]
+* [[To-Do List]]
+* [[Setting Up]]
