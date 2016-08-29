@@ -15,7 +15,7 @@ Before you even click the new issue button, please ensure...
 
 ### Opening your issue
 
-Everything has checked out and you match all the criteria so it's time to open a new issue. To do this please click [here](https://github.com/GlowstoneMC/GlowstonePlusPlus/issues/new) and you will be taken to the page to open a new issue. 
+Everything has checked out and you match all the criteria so it's time to open a new issue. To do this please click [here](https://github.com/GlowstoneMC/Glowstone/issues/new) and you will be taken to the page to open a new issue. 
 
 **Choose a good title!** Make sure you use a descriptive name for the issue, do not use a title like "thing broke". Instead, title your issue "wooden doors won't open" so that developers can quickly fix your issue. It also cleans up the issue tracker, as duplicate issues will not be opened as often.  
 
@@ -51,7 +51,7 @@ As long as you have checked all of these then you are good to go!
 
 ### Opening your issue
 
-Everything has checked out and you match all the criteria so its time to open a new issue. To do this please click [here](https://github.com/GlowstoneMC/GlowstonePlusPlus/issues/new) and you will be taken to the page to open a new issue. 
+Everything has checked out and you match all the criteria so its time to open a new issue. To do this please click [here](https://github.com/GlowstoneMC/Glowstone/issues/new) and you will be taken to the page to open a new issue. 
 
 1. **Make sure you use a useful name for the issue.** Issues like "I want a thing" or "Thingie needs to be added right now" make it difficult for the developers to find the issue at a glance and decide if it's worth investigating further. Remember that if the developers don't look your issue, it probably won't get added!
 2. **Go into detail.** When typing in the body of your issue it is of absolutely no use to anybody if you just copy and paste what you have already said in the title and leave it like that. Go into as much detail as you can. One thing that is always helpful is to go into detail on how the feature would work, what type of commands would be added, would you get effects as a side effect, etc. All of these things should be explained if possible, along with anything else that may be helpful for everyone to know!
