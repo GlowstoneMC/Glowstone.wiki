@@ -1,4 +1,4 @@
-This page documents code style guidelines. For general contributing guidelines, see [CONTRIBUTING.md](https://github.com/SpaceManiac/Glowstone/blob/master/CONTRIBUTING.md).
+This page documents code style guidelines. For general contributing guidelines, see [CONTRIBUTING.md](https://github.com/GlowstoneMC/Glowstone/blob/master/.github/CONTRIBUTING.md).
 
 # Code Guidelines
 * Generally, follow [Google](https://google.github.io/styleguide/javaguide.html) style guidelines.
