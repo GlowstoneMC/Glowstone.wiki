@@ -20,5 +20,5 @@ Contributing:
 * [[Setting Up Tips]]
 * [[To-Do List]]
 * [[Code Style]]
-* [Contributing](https://github.com/GlowstonePlusPlus/GlowstonePlusPlus/blob/master/CONTRIBUTING.md)
+* [Contributing](https://github.com/GlowstoneMC/Glowstone/blob/master/.github/CONTRIBUTING.md)
 * [[PR Handling]]
