@@ -34,4 +34,5 @@ If you need help with something or if the wiki can't answer your question, you c
 * [Contribution Policy](https://github.com/GlowstoneMC/Glowstone/blob/master/.github/CONTRIBUTING.md)
 * [[PR Handling]]
 
-
+## Glowstone Documentation
+* [[Item type system]]
