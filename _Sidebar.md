@@ -23,3 +23,7 @@ Contributing:
 * [[Code Style]]
 * [Contribution Policy](https://github.com/GlowstoneMC/Glowstone/blob/master/.github/CONTRIBUTING.md)
 * [[PR Handling]]
+
+Documentation:
+
+* [[Item type system]]
