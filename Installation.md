@@ -84,8 +84,8 @@ Finally, double click the `start.command` file to start the server.
 If you have any trouble setting up, we would be happy to help you on the [forums](https://forums.glowstone.net/), [Discord](https://discord.gg/TFJqhsC), or [IRC](https://webchat.esper.net/?nick=webchat-.....&channels=glowstone&prompt=0). Otherwise, congratulations! You've just installed Glowstone!
 
 * If you can't access your server from your public IP, make sure you have [port forwarded](http://portforward.com/english/applications/port_forwarding/Minecraft_Server/) or used a UPnP port mapper to allow incoming connections to your server.
-* For server issues or suggestions, [create an issue](https://github.com/GlowstoneMC/Glowstone/wiki/Opening-Tickets) on Github.  
+* For server issues or suggestions, [[create an issue|Opening Tickets]] on Github.  
 * By default, all configuration files are in the `config` folder.
 
 ## Plugins
-Most [Bukkit](http://dev.bukkit.org/bukkit-plugins/), [Spigot](https://www.spigotmc.org/resources/categories/bukkit.4/) and [Paper](https://aquifermc.org/resources/categories/server-plugins.2/) plugins will work on Glowstone. Only plugins that use Paper-Server, Spigot-Server, CraftBukkit or Minecraft code will not work, unless they are designed to fail gracefully. [Read more](https://github.com/GlowstoneMC/Glowstone/wiki/Plugin-Compatibility).
+Most [Bukkit](http://dev.bukkit.org/bukkit-plugins/), [Spigot](https://www.spigotmc.org/resources/categories/bukkit.4/) and [Paper](https://aquifermc.org/resources/categories/server-plugins.2/) plugins will work on Glowstone. Only plugins that use Paper-Server, Spigot-Server, CraftBukkit or Minecraft code will not work, unless they are designed to fail gracefully. [[Read more|Plugin Compatibility]].
