@@ -23,4 +23,4 @@ This is a to-do list for Glowstone, containing missing features from the latest 
 
 ## Inconsistencies and bugs
 
-- You can place blocks at the same location as an entity
+- You can place a block where an entity's bounding box is
