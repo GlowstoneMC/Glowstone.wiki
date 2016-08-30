@@ -14,4 +14,4 @@ The permission structure for the files is as follows:
 
 [Maven 3.x.x](https://maven.apache.org/download.cgi) must be used. Earlier versions will fail.
 
-Please make sure to read up on the [Code Style](https://github.com/GlowstoneMC/Glowstone/wiki/Code-Style).
+Please make sure to read up on the [[Code Style]].
