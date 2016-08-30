@@ -36,7 +36,7 @@ java.lang.RuntimeException: Failed to bind to address. Maybe it is already in us
         at net.glowstone.GlowServer.main(GlowServer.java:93)
 ```
 
-This error means that you've already got a server running on the port that you've configured. When starting the server, please make sure you do so by following the methods in [the installation instructions](), instead of double-clicking the JAR. If you do double-click the JAR, the server will start up, but you won't have any console, so you'll have to kill it using the [task manager](http://i.imgur.com/qWU4qVg.png) or whatever process management tools are relevant to your system.
+This error means that you've already got a server running on the port that you've configured. When starting the server, please make sure you do so by following the methods in [[the installation instructions|Installation]], instead of double-clicking the JAR. If you do double-click the JAR, the server will start up, but you won't have any console, so you'll have to kill it using the [task manager](http://i.imgur.com/qWU4qVg.png) or whatever process management tools are relevant to your system.
 
 * If you're converting from Bukkit, make sure you've stopped the old Bukkit server, if you plan to use the same port.
 * Make sure you're not running more than one copy of Glowstone on the same port.
@@ -48,10 +48,10 @@ This error means that you've already got a server running on the port that you'v
 ### Unsupported major.minor version
 
 ```
-Exception in thread "main" java.lang.UnsupportedClassVersionError: net/glowstone/GlowServer : Unsupported major.minor version 51.0
+Exception in thread "main" java.lang.UnsupportedClassVersionError: net/glowstone/GlowServer : Unsupported major.minor version 52.0
 ```
 
-This error means that you're running a Java version older than Java 7, and you'll need to update. On Windows and Linux, this should be fairly self-explanatory, but Mac OS X users may find that they've already upgraded Java. If you use Mac OS X, then you should follow [this excellent guide](https://gist.github.com/johan/10590467).
+This error means that you're running a Java version older than Java 8, and you'll need to update. On Windows and Linux, this should be fairly self-explanatory, but macOS users may find that they've already upgraded Java. If you use Mac OS X, then you should follow [this excellent guide](https://gist.github.com/johan/10590467).
 
 ### java.lang.ClassNotFoundException: net.minecraft.server or org.bukkit.craftbukkit
 
@@ -62,7 +62,9 @@ org.bukkit.plugin.InvalidPluginException: java.lang.NoClassDefFoundError: net/mi
 
 This error is caused by plugins whose developers refused or were unable to use pure Bukkit classes when writing their plugins, and instead used CraftBukkit or internal Minecraft classes to achieve the functionality they needed.
 
-These plugins are often called "impure" plugins, and aren't technically Bukkit plugins at all. They will not work with Glowstone. You will have to ask the developer of the plugin to add Glowstone support, or fix the plugin yourself, if you're able to. This is commonly done using ProtocolLib, which also uses internal Minecraft classes, so it isn't compatible with Glowstone either.
+These plugins are often called "impure" plugins, and aren't technically Bukkit plugins at all. They will not work with Glowstone, unless [Linkstone](https://github.com/GlowstoneMC/Linkstone) supports them. You will have to ask the developer of the plugin to add Glowstone support, or fix the plugin yourself, if you're able to. 
+
+Plugins that rely on ProtocolLib will also have the same issue, as it uses internal Minecraft classes.
 
 You can find more information on the supported plugins at [[Plugin Compatibility]]
 
