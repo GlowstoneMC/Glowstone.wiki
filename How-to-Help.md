@@ -7,13 +7,13 @@ Glowstone is written in Java and uses Google's code style guidelines. For more i
 * Fork Glowstone, and if necessary, Glowkit (please link to your Glowkit PR from your Glowstone PR). Make a new branch describing your new feature in a word or two.  
 * After you're done, you can submit a pull request. It will be reviewed by Glowstone's collaborators, and you'll be able to revise your code to be (almost) perfect! We might even pitch in some code. Make sure you look at your repository for incoming pull requests.
 
-Be advised that this is just a summary and you should read [CONTRIBUTING.md](https://github.com/GlowstoneMC/Glowstone-Legacy/blob/master/CONTRIBUTING.md) and [[PR Handling]].
+Be advised that this is just a summary and you should read [[Contributing]] and [[PR Handling]].
 
 # Documentation
 We are also in need of people to document Glowstone. Small changes, like grammar and formatting are welcome on the wiki and in the code.
 
-[Project Documentation Todo](https://github.com/GlowstoneMC/Glowstone-Legacy/issues/167)  
-[Code Documentation Todo](https://github.com/GlowstoneMC/Glowstone-Legacy/issues/96)
+[Project Documentation Todo](https://github.com/GlowstoneMC/Glowstone/issues/358)  
+[Code Documentation Todo](https://github.com/GlowstoneMC/Glowstone/issues/359)
 
 # Testing
 Glowstone is in development, and we need your help to make it as stable as possible!
