@@ -27,7 +27,7 @@ If you need help with something or if the wiki can't answer your question, you c
 
 ## Contributing
 * [[How to Help]]
-* [[Setting Up]]
+* [[Setting Up Tips]]
 * [[To-Do List]]
 * [[Code Style]]
 * [Contributing](https://github.com/GlowstonePlusPlus/GlowstonePlusPlus/blob/master/CONTRIBUTING.md)
