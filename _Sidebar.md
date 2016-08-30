@@ -19,6 +19,7 @@ Contributing:
 * [[How to Help]]
 * [[Setting Up Tips]]
 * [[To-Do List]]
+* [[Contributing]]
 * [[Code Style]]
 * [Contribution Policy](https://github.com/GlowstoneMC/Glowstone/blob/master/.github/CONTRIBUTING.md)
 * [[PR Handling]]
