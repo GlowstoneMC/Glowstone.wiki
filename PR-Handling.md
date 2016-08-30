@@ -1,20 +1,19 @@
-This page describes the process used by Glowstone PR handlers and maintainers to manage pull requests. For guidelines on creating your own pull requests, see [CONTRIBUTING.md](https://github.com/GlowstoneMC/Glowstone/blob/master/.github/CONTRIBUTING.md) and [[Code Style]].
+This page describes the process used by Glowstone PR handlers and contributors to manage pull requests. For guidelines on creating your own pull requests, see [[Contributing]] and [[Code Style]].
 
 **How the process is meant to go:**
 
-1. A PR is opened according to the guidelines in [CONTRIBUTING.md](https://github.com/GlowstoneMC/Glowstone/blob/master/.github/CONTRIBUTING.md).
+1. A PR is opened according to the guidelines in [[Contributing]].
 2. The PR is assigned to one of the PR handlers (self-assigned or by a higher up).
 3. The assigned handler and other community members provide feedback on the PR.
 4. More commits are pushed to the PR as work is done.
 5. Eventually, the submitter and the handler/community seem to agree the PR is complete.
-6. The PR is rebased to master and squashed to one commit with a descriptive commit message by the submitter.
-7. A maintainer gives their approval and merges the PR.
+7. A maintainer gives their approval and squahes and then merges the PR.
 
 **How "work in progress" PRs get reviewed:**
 
-1. Author opens a PR with the title prefixed `[WIP]` to indicate it is a "work in progress".
+1. Author opens a PR with the `Status: in progress` label to indicate it is a "work in progress".
 2. Author updates PR as required, gathering community feedback.
-3. When the author feels the PR is ready for full review, they remove `[WIP]` from the title.
+3. When the author feels the PR is ready for full review, they replace the `Status: in progress` label with `Status: ready`
 4. Normal PR review continues (see above).
 
 **Notes:**
@@ -22,8 +21,6 @@ This page describes the process used by Glowstone PR handlers and maintainers to
 * PRs which implement some discrete chunk of a feature (e.g. Cows) but not the whole feature (e.g. all Animals) are acceptable to a degree.
 * PRs which are intended to improve performance should only be accepted if there is evidence they succeed at doing so.
 * PRs which fix bugs are acceptable.
-* PRs which only change whitespace are not accepted.
-    * Whitespace issues in the master branch are to be brought to the attention of a handler or maintainer, preferably over Gitter/IRC.
 * PRs which are inactive for a period of a week, or fail to meet the contributing guidelines within 3 days of their creation, are closed. The submitter may reopen them later.
 * If a PR is determined to be making a change which is not desirable, and the submitter does not wish to change direction, it is closed.
     * WIP PRs that are inactive for longer than 2 months will be closed.
@@ -33,10 +30,3 @@ This page describes the process used by Glowstone PR handlers and maintainers to
 * If multiple people have contributed code to the PR, those other than the commit author should be @ credited in the commit message.
 * Assignment of a PR to a handler can change after it is first assigned.
 * PRs can re-enter WIP status after being opened.
-
--------
-
-### In-depth Process Overview
-
-**Standard model for review**
-![review](http://i.imgur.com/BUvBQN4.png)
