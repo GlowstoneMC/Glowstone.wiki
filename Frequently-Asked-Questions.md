@@ -51,7 +51,7 @@ This error means that you've already got a server running on the port that you'v
 Exception in thread "main" java.lang.UnsupportedClassVersionError: net/glowstone/GlowServer : Unsupported major.minor version 52.0
 ```
 
-This error means that you're running a Java version older than Java 8, and you'll need to update. On Windows and Linux, this should be fairly self-explanatory, but macOS users may find that they've already upgraded Java. If you use Mac OS X, then you should follow [this excellent guide](https://gist.github.com/johan/10590467).
+This error means that you're running a Java version older than Java 8, and you'll need to update. On Windows and Linux, this should be fairly self-explanatory, but macOS users may find that they've already upgraded Java. If you use macOS, then you should follow [this excellent guide](https://gist.github.com/johan/10590467).
 
 ### java.lang.ClassNotFoundException: net.minecraft.server or org.bukkit.craftbukkit
 
@@ -66,7 +66,7 @@ These plugins are often called "impure" plugins, and aren't technically Bukkit p
 
 Plugins that rely on ProtocolLib will also have the same issue, as it uses internal Minecraft classes.
 
-You can find more information on the supported plugins at [[Plugin Compatibility]]
+You can find more information on the supported plugins at [[Plugin Compatibility]].
 
 # Bugs & features
 
