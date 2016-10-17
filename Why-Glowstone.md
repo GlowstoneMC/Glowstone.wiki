@@ -1,6 +1,6 @@
 ## I'm coming from Spigot/CraftBukkit/PaperSpigot. Why should I use Glowstone?
 
-Before we explain the benefits of moving to Glowstone, we would like to say that Glowstone is not complete and you will notice some missing features from moving from your CraftBukkit-based server. We also don't support `nms` or `obc` code, though this is being worked on through [Linkstone](https://github.com/GlowstoneMC/Linkstone).
+Before we explain the benefits of moving to Glowstone, we would like to say that Glowstone is not complete and you will notice some missing features from moving from your CraftBukkit-based server. We also don't support `nms` or `obc` code, though this is being worked on through [Linkstone](https://github.com/GlowstoneMC/Linkstone). In other words, Glowstone does not provide `org.bukkit.craftbukkit.*` and `net.minecraft.server.*` packages, so plugins using these packages will break.
 
 Glowstone is completely open source. We don't depend on internal Minecraft code, all of it is original. This also means our code is a lot simpler and a lot more optimized in most places than CraftBukkit and Minecraft.
 
