@@ -9,16 +9,13 @@ This is a to-do list for Glowstone, containing missing features from the latest 
 - \(**Major**\) Entity AI
 - Mob spawning (automatically) in world
 - \(**Major**\) Implement remaining 1.8 commands ([#13](https://github.com/GlowstoneMC/Glowstone/issues/13))
-- Command selectors
 - Entity death drops
-- Entity sounds
-- \(**Major**\) Particles
 - \(**Major**\) World Borders
 - Absorption ([#208](https://github.com/GlowstoneMC/Glowstone/issues/208))
 - \(**Major**\) Boats (1.9 feature) - *Requires re-write of the passenger system (WIP by @momothereal)*
 - Pistons (technical functionality, Tile Entity, etc.)
 - \(**Major**\) New structures: Igloos & End City (1.9 feature) ([#265](https://github.com/GlowstoneMC/Glowstone/pull/265))
-- \(**Major**\) Horses (and fix the passenger system) - Currently WIP by @momothereal
+- \(**Major**\) Horses
 - \(**Major**\) Command Blocks
 
 ## Inconsistencies and bugs
