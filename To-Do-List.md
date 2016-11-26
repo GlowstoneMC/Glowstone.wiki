@@ -17,7 +17,3 @@ This is a to-do list for Glowstone, containing missing features from the latest 
 - \(**Major**\) New structures: Igloos & End City (1.9 feature) ([#265](https://github.com/GlowstoneMC/Glowstone/pull/265))
 - \(**Major**\) Horses
 - \(**Major**\) Command Blocks
-
-## Inconsistencies and bugs
-
-- You can place a block where an entity's bounding box is
