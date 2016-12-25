@@ -26,4 +26,5 @@ Contributing:
 
 Documentation:
 
+* [[Creating custom entities]]
 * [[Item type system]]
