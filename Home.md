@@ -36,3 +36,4 @@ If you need help with something or if the wiki can't answer your question, you c
 
 ## Glowstone Documentation
 * [[Item type system]]
+* [[Creating custom entities]]
