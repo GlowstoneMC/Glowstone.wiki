@@ -152,3 +152,10 @@ Location location = [...];
 GlowWorld gWorld = (GlowWorld) world; // cast your world to the implementation
 CustomSheep entity = (CustomSheep) gWorld.spawn(location, CustomSheep.class, CreatureSpawnEvent.SpawnReason.CUSTOM); // use the GlowWorld#spawn(location, class, spawnReason) method to spawn custom entities
 ```
+
+## Entity AI
+Entity AI is represented as "Tasks" in Glowstone. It is possible to create entity AI tasks since version `2017.0.1.1`, and only to Living entities (entities [indirectly] extending `GlowLivingEntity`). The Entity Task API is not very stable yet and is subject to frequent change. Once again, this API is not exposed to Glowkit, so you will need to use Glowstone as your dependency.
+
+*At the moment of writing this, Pathfinding is not officially implemented in Glowstone in any way.*
+
+Tasks are pulsed every tick in a separate thread from the world. As such, you should not interact with the world's blocks directly as to prevent concurrency issues. *To be continued...*
