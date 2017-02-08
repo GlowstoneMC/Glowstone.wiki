@@ -3,9 +3,9 @@
 Installing Glowstone is as easy as installing any other server software.
 
 ## Install Java
-Install [Oracle Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) (recommended). If you're running a Linux distro, look into installing Oracle Java through your package manager before using these downloads. But, if you really don't want Oracle Java, you can use [OpenJDK](http://openjdk.java.net/install/).
+Install [Oracle Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) (recommended). If you're running a Linux distro, look into installing Oracle Java through your package manager before using these downloads. But, if you really don't want Oracle Java, you can use [OpenJDK](http://openjdk.java.net/install/). Note: We require Java 8 update 101 or greater. Our Maven repository uses a Let's Encrypt HTTPS certificate, and Let's Encrypt was added to the Java truststore in update 101. Without this truststore, our library manager fails to pull dependencies from our server, due to an SSL security error.
 
-Confirm that you have Java 8 by running `java -version` in your system's command prompt/terminal. You should see something like `version "1.8.0_92"` at the top. As long as it includes `1.8`, you're good.
+Confirm that you have Java 8 by running `java -version` in your system's command prompt/terminal. You should see something like `java version "1.8.0_112"` at the top. As long as it includes `1.8`, and the number after the `_` is more than 101, you're good.
 
 If you installed Java 8 on macOS, but `java -version` is showing an older version, run
 ```bash
