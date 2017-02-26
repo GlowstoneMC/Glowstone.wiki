@@ -17,6 +17,7 @@ If you need help with something or if the wiki can't answer your question, you c
 * [[Plugin Compatibility]]
 * [[Opening Tickets]]
 * [[Library Management]]
+* [[Server icon]]
 
 ## Downloads
 * [Download](https://bamboo.gserv.me/browse/GSPP-SRV/latest/artifact/shared/Version-Independent-Server-JAR/glowstone.jar)
