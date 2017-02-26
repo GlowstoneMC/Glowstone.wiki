@@ -13,6 +13,7 @@ Using Glowstone:
 * [[Plugin Compatibility]]
 * [[Opening Tickets]]
 * [[Library Management]]
+* [[Server icon]]
 
 Contributing:
 
