@@ -4,4 +4,4 @@ It looks something like this:
 ![Glowstone server icon](http://i.imgur.com/jXN0eJW.png)
 
 
-You can have one too! Just put a 64x PNG image named `server-icon.png` into the Glowstone config folder.
+You can have one too! Just put a 64x PNG image named `server-icon.png` into the Glowstone `config` folder.
