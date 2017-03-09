@@ -68,7 +68,7 @@ public class CustomSheep extends GlowSheep {
     @Override
     public boolean entityInteract(GlowPlayer player, InteractEntityMessage message) {
         if (message.getAction() == InteractEntityMessage.Action.INTERACT) { // check if the sheep is being clicked on
-            ItemStack holding = InventoryUtil.itemOrEmtpy(player.getItemInHand()); // the item the player is holding
+            ItemStack holding = InventoryUtil.itemOrEmpty(player.getItemInHand()); // the item the player is holding
             if (holding.getType() == Material.LONG_GRASS && holding.getDurability() == 2 && !isGreen()) { // check if the item is Fern, and the sheep is not already green
                 setGreen(true);
                 return true;
