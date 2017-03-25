@@ -77,3 +77,15 @@ Glowstone is a completely custom server software - that means that it does not u
 As Glowstone doesn't, and can't, use the relevant Minecraft code for anything it implements, all of the features you'd expect from a Minecraft server must be rewritten from scratch.
 
 As a result, Glowstone development is a little slow for some people's tastes, and leaves many new users somewhat confused. While we are working to be a complete Minecraft server replacement, these things take time, and so we encourage you to check out [[Current Features]].
+
+## Frequently asked features
+
+Some features are frequently requested to us, and some will likely never be added officially.
+
+### Support for older versions
+
+We have taken the decision not to support older versions on Minecraft. We will always try to update to the latest Minecraft version once the Bukkit API is updated. However, you may be able to achieve this by using 3rd party tools and plugins like [BungeeCord](https://www.spigotmc.org/wiki/bungeecord/). We have also worked with [ProtocolSupport](https://github.com/ProtocolSupport/ProtocolSupport)'s team to make it possible to host older Minecraft versions on the latest version of Glowstone.
+
+### Support for Sponge plugins
+
+In the past, we have worked with Sponge's team to support the Sponge API on Glowstone. Unfortunately, we have dropped this objective and we will likely never officially support Sponge plugins on our platform. More details on this topic can be found [here](https://forums.glowstone.net/topic/45/about-sponge).
