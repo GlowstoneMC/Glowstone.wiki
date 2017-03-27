@@ -111,3 +111,6 @@ Used to control mob spawn limits. Currently not implemented.
 
 ## database
 Used to control the database engine used by some plugins. Glowstone now includes MySQL/SQLite by default.
+
+# worlds.yml
+This is used to customize the terrain generation and other world specific settings that don't belong in the main configuration file.
