@@ -14,23 +14,34 @@ The `glowstone.yml` file allows you to edit your server settings. It can be foun
 <tr><td>motd</td><td>string</td><td>Glowstone Server</td><td>The message shown in the server list.</td></tr>
 <tr><td>shutdown-message</td><td>string</td><td>Server shutting down.</td><td>The message used to kick players when the server stops.</td></tr>
 <tr><td>use-jline</td><td>boolean</td><td>true</td><td>Whether the fancy console is enabled. Disable if you're having console problems.</td></tr>
+<tr><td>allow-client-mods</td><td>boolean</td><td>true</td><td>Tell Forge clients whether or not the server allows for client mods.</td></tr>
 <tr><td>snooper-enabled</td><td>boolean</td><td>false</td><td>Whether Minecraft stats reporting is enabled. Currently not implemented.</td></tr>
+</table>
+
+## console
+<table>
+<tr><th>Key</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr><td>use-jline</td><td>boolean</td><td>true</td><td>Whether the fancy console is enabled. Disable if you're having console problems.</td></tr>
+<tr><td>prompt</td><td>string</td><td>'>'</td><td>The console prompt that appear before the input field</td></tr>
+<tr><td>date-format</td><td>string</td><td>HH:mm:ss</td><td>How the time and date are displayed within the console.</td></tr>
+<tr><td>log-date-format</td><td>string</td><td>yyyy/MM/dd HH:mm:ss</td><td>How the time and date are logged in the log files.</td></tr>
 </table>
 
 ## game
 Used to configure gameplay settings.
 <table>
 <tr><th>Key</th><th>Type</th><th>Default</th><th>Description</th></tr>
-<tr><td>gamemode</td><td>string</td><td>SURIVAL</td><td>The default gamemode, one of SURVIVAL, CREATIVE, or ADVENTURE.</td></tr>
+<tr><td>gamemode</td><td>string</td><td>SURIVAL</td><td>The default gamemode, one of SURVIVAL, CREATIVE, ADVENTURE, or SPECTATOR.</td></tr>
 <tr><td>gamemode-force</td><td>boolean</td><td>false</td><td>Whether players are forced to the default gamemode on join.</td></tr>
 <tr><td>difficulty</td><td>string</td><td>NORMAL</td><td>The difficulty, one of PEACEFUL, EASY, NORMAL, or HARD.</td></tr>
 <tr><td>hardcore</td><td>boolean</td><td>false</td><td>Whether hardcore mode (ban on death) is enabled.</td></tr>
-<tr><td>pvp</td><td>boolean</td><td>true</td><td>Whether player vs. player mode is enabled.</td></tr>
+<tr><td>pvp</td><td>boolean</td><td>true</td><td>Whether player vs. player mode is enabled. Currently not implemented.</td></tr>
 <tr><td>max-build-height</td><td>integer</td><td>256</td><td>The maximum height at which players may build.</td></tr>
 <tr><td>announce-achievements</td><td>boolean</td><td>true</td><td>Whether achievements are announced in the chat.</td></tr>
 <tr><td>allow-flight</td><td>boolean</td><td>false</td><td>Whether flight prevention is disabled. Currently not implemented.</td></tr>
 <tr><td>command-blocks</td><td>boolean</td><td>false</td><td>Whether command blocks are enabled. Currently not implemented.</td></tr>
 <tr><td>resource-pack</td><td>string</td><td></td><td>The URL of the resource pack to send to clients by default.</tr></td>
+<tr><td>resource-pack-hash</td><td>string</td><td></td><td>The hash of the resource pack for data integrity purposes.</tr></td>
 </table>
 
 ## world
@@ -43,11 +54,12 @@ Used to choose how the default worlds are configured. For advanced world configu
 <tr><td>spawn-radius</td><td>integer</td><td>16</td><td>The radius around a world's spawn point to protect from damage, or 0 to disable.</td></tr>
 <tr><td>view-distance</td><td>integer</td><td>8</td><td>The radius of the area of chunks to send to players.</td></tr>
 <tr><td>gen-structures</td><td>boolean</td><td>true</td><td>Whether structures (villages, strongholds, etc.) are generated.</td></tr>
-<tr><td>gen-settings</td><td>string</td><td></td><td>The settings string for the main world's generator.</td></tr>
 <tr><td>allow-nether</td><td>boolean</td><td>true</td><td>Whether a Nether is created by default.</td></tr>
 <tr><td>allow-end</td><td>boolean</td><td>true</td><td>Whether an End is created by default.</td></tr>
 <tr><td>keep-spawn-loaded</td><td>boolean</td><td>true</td><td>Whether chunks around world spawns are kept loaded by default.</td></tr>
 <tr><td>populate-anchored-chunks</td><td>boolean</td><td>false</td><td>Whether anchored chunks, like world spawns, are populated as soon as they are loaded. False means that these chunks will wait to be populated until a player loads those chunks for the first time, resulting in a long "Downloading terrain" wait time, and server stutter on first world join.</td></tr>
+<tr><td>classic-style-water</td><td>boolean</td><td>false</td><td>Changes the water flow behavior to be finite with a moving source.</td></tr>
+<tr><td>disable-generation</td><td>boolean</td><td>false</td><td>Disables world generation.</td></tr>
 </table>
 
 ## folders
