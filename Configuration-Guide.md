@@ -91,6 +91,7 @@ Advanced server configuration options.
 <tr><td>deprecated-verbose</td><td>true, false, default</td><td>false</td><td>Whether to always, never, or only sometimes show deprecation warnings for plugins.</td></tr>
 <tr><td>compression-threshold</td><td>integer</td><td>256</td><td>The minimum packet size to compress. -1 to disable, 0 to compress everything.</td></tr>
 <tr><td>proxy-support</td><td>boolean</td><td>false</td><td>Whether proxy (e.g. BungeeCord) support is enabled, granting access to the real IP and UUID of proxied players. Requires the proxy to be configured correctly.</tr></td>
+<tr><td>player-sample-count</td><td>integer</td><td>12</td><td>How many online players are shown in the server list.</tr></td>
 </table>
 
 ## extras
