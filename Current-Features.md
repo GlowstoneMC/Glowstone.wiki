@@ -21,14 +21,17 @@
     * General entity storage and display
       * Passive mobs
       * Monsters
-    * Entity death (no drops)
+    * Basic entity AI (look)
+    * Entity passive spawn on chunk generation
+    * Entity death (with drops)
+    * Entity physics
 * Generator
     * Biome grid
     * Decorators
     * Structures
     * Objects
         * Trees
-    * Nether, world and superflat support
+    * Nether, overworld and superflat support
     * Incomplete End support
     * Noise
         * Simplex
@@ -65,6 +68,7 @@
     * Whitelist
     * UUID
     * Universal skin support
+    * Skin flags and main hand support
 * Metrics
 * Library management
 * Configuration
