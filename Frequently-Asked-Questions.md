@@ -21,7 +21,7 @@ If you've gone through this page and still can't find the answer to your questio
 
 **Yes you still have to follow it!**
 
-Glowstone is a Minecraft server - that is to say, it implements the Minecraft protocol, is designed to work with Minecraft clients, and allows users to play Minecraft with other users. Anyone that plays Minecraft in any capacity or runs a service that works with Minecraft players is required to follow the [Minecraft EULA](https://account.mojang.com/documents/minecraft_eula).
+Glowstone is a Minecraft server - that is to say, it implements the Minecraft protocol, is designed to work with Minecraft clients, and allows users to play Minecraft with other users. Anyone that plays Minecraft in any capacity or runs a service that works with Minecraft players is required to follow the [Minecraft EULA](https://account.mojang.com/documents/minecraft_eula). See _Blizzard v bnetd_.
 
 If you feel that this is incorrect, we suggest that you seek professional legal counsel before inadvertently breaking the EULA.
 
