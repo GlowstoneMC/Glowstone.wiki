@@ -83,7 +83,7 @@ Drag start.command into the Terminal window. Confirm there is a space between `c
 Finally, double click the `start.command` file to start the server.
 
 ## After thoughts
-If you have any trouble setting up, we would be happy to help you on the [forums](https://forums.glowstone.net/), [Discord](https://discord.gg/TFJqhsC), or [IRC](https://webchat.esper.net/?nick=webchat-.....&channels=glowstone&prompt=0). Otherwise, congratulations! You've just installed Glowstone!
+If you have any trouble setting up, we would be happy to help you on the [forums](https://forums.glowstone.net/), [Discord](https://discord.gg/TFJqhsC), or IRC (`#glowstone` on esper). Otherwise, congratulations! You've just installed Glowstone!
 
 * If you can't access your server from your public IP, make sure you have [port forwarded](http://portforward.com/english/applications/port_forwarding/Minecraft_Server/) or used a UPnP port mapper to allow incoming connections to your server.
 * For server issues or suggestions, [[create an issue|Opening Tickets]] on Github.  
