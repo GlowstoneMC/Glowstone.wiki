@@ -60,7 +60,7 @@ Using a text editor like TextEdit, create a new start script named `start.comman
 
 ```bash
 #!/bin/bash  
-cd "$( dirname "$0" )"  
+cd '$( dirname "$0" )'
 java -Xms1G -Xmx1G -XX:+UseG1GC -XX:MaxGCPauseMillis=30 -jar glowstone.jar
 ```
 
