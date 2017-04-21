@@ -13,7 +13,6 @@ The `glowstone.yml` file allows you to edit your server settings. It can be foun
 <tr><td>whitelisted</td><td>boolean</td><td>false</td><td>Whether the whitelist is enabled.</td></tr>
 <tr><td>motd</td><td>string</td><td>Glowstone Server</td><td>The message shown in the server list.</td></tr>
 <tr><td>shutdown-message</td><td>string</td><td>Server shutting down.</td><td>The message used to kick players when the server stops.</td></tr>
-<tr><td>use-jline</td><td>boolean</td><td>true</td><td>Whether the fancy console is enabled. Disable if you're having console problems.</td></tr>
 <tr><td>allow-client-mods</td><td>boolean</td><td>true</td><td>Tell Forge clients whether or not the server allows for client mods.</td></tr>
 <tr><td>snooper-enabled</td><td>boolean</td><td>false</td><td>Whether Minecraft stats reporting is enabled. Currently not implemented.</td></tr>
 </table>
