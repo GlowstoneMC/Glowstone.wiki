@@ -84,8 +84,12 @@ Some features are frequently requested to us, and some will likely never be adde
 
 ### Support for older versions
 
-We have taken the decision not to support older versions on Minecraft. We will always try to update to the latest Minecraft version once the Bukkit API is updated. However, you may be able to achieve this by using 3rd party tools and plugins like [BungeeCord](https://www.spigotmc.org/wiki/bungeecord/). We have also worked with [ProtocolSupport](https://github.com/ProtocolSupport/ProtocolSupport)'s team to make it possible to host older Minecraft versions on the latest version of Glowstone.
+We have taken the decision not to support older versions on Minecraft. We will always try to update to the latest Minecraft version once the Bukkit API is updated. However, you may be able to achieve this by using third-party tools and plugins like [BungeeCord](https://www.spigotmc.org/wiki/bungeecord/). We have also worked with [ProtocolSupport](https://github.com/ProtocolSupport/ProtocolSupport)'s team to make it possible to host older Minecraft versions on the latest version of Glowstone.
 
 ### Support for Sponge plugins
 
 In the past, we have worked with Sponge's team to support the Sponge API on Glowstone. Unfortunately, we have dropped this objective and we will likely never officially support Sponge plugins on our platform. More details on this topic can be found [here](https://forums.glowstone.net/topic/45/about-sponge).
+
+### Support for Minecraft Pocket Edition
+
+At this time, we simply do not have the time and resources to work on a Pocket Edition port for Glowstone, and we would rather focus our work on the PC version. Some third-party projects (like [ProtocolSupport](https://github.com/ProtocolSupport/ProtocolSupport/tree/mcpenew)) are currently working on this kind of support on Bukkit platforms.
