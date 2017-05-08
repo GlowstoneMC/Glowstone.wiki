@@ -12,6 +12,7 @@ If you've gone through this page and still can't find the answer to your questio
     1. [java.lang.ClassNotFoundException: net.minecraft.server or org.bukkit.craftbukkit](#javalangclassnotfoundexception-netminecraftserver-or-orgbukkitcraftbukkit)
 * [Bugs & features](#bugs-&-features)
     1. [[Insert feature here] doesn't work!](#insert-feature-here-doesnt-work)
+    2. [Frequently asked features](#frequently-asked-features)
 
 # Legal stuff
 
@@ -93,3 +94,7 @@ In the past, we have worked with Sponge's team to support the Sponge API on Glow
 ### Support for Minecraft Pocket Edition
 
 At this time, we simply do not have the time and resources to work on a Pocket Edition port for Glowstone, and we would rather focus our work on the PC version. Some third-party projects (like [ProtocolSupport](https://github.com/ProtocolSupport/ProtocolSupport/tree/mcpenew)) are currently working on this kind of support on Bukkit platforms.
+
+### Piston functionality
+
+Pistons are some of the most technical and complex blocks in Minecraft, and figuring out a way to replicate vanilla behavior is a difficult task. For the time being, we have decided to wait for the release of version 1.13 before pushing an implementation for pistons.
