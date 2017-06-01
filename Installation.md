@@ -25,7 +25,7 @@ Using a text editor like Notepad, create a new start script named `start.bat` to
 
 ```batch
 @echo off  
-java -Xms1G -Xmx1G -XX:+UseG1GC -XX:MaxGCPauseMillis=30 -jar glowstone.jar
+java -Xms1G -Xmx1G -XX:+UseG1GC -jar glowstone.jar
 pause
 ```
 Make sure you select `All Files` as the file type in the save window.
@@ -39,7 +39,7 @@ Using a text editor like gedit, mousepad, Atom, Sublime Text, nano, (Neo)vi(m), 
 #!/bin/sh  
 BINDIR=$(dirname "$(readlink -fn "$0")")  
 cd "$BINDIR"  
-java -Xms1G -Xmx1G -XX:+UseG1GC -XX:MaxGCPauseMillis=30 -jar glowstone.jar
+java -Xms1G -Xmx1G -XX:+UseG1GC -jar glowstone.jar
 ```
 
 Open terminal, go to your Glowstone folder and enter this command to give the script execute permissions:
@@ -61,7 +61,7 @@ Using a text editor like TextEdit, create a new start script named `start.comman
 ```bash
 #!/bin/bash  
 cd '$( dirname "$0" )'
-java -Xms1G -Xmx1G -XX:+UseG1GC -XX:MaxGCPauseMillis=30 -jar glowstone.jar
+java -Xms1G -Xmx1G -XX:+UseG1GC -jar glowstone.jar
 ```
 
 Open terminal, change current directory by typing `cd` and dragging and dropping the Glowstone folder into terminal window.
