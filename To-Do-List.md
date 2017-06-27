@@ -6,7 +6,6 @@ This is a to-do list for Glowstone, containing missing features from the latest 
 ## Missing Features
 
 - \(**Major**\) Implement remaining 1.8 commands ([#13](https://github.com/GlowstoneMC/Glowstone/issues/13))
-- \(**Major**\) World Borders
 - Absorption ([#208](https://github.com/GlowstoneMC/Glowstone/issues/208))
 - \(**Major**\) Boats (1.9 feature) - *Requires re-write of the passenger system (WIP by @momothereal)*
 - Pistons (technical functionality, Tile Entity, etc.)
