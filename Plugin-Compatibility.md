@@ -2,8 +2,6 @@
 
 ---
 
-[**Submit a plugin**](https://circuitsoft.typeform.com/to/awP67u)
-
 In general, Glowstone should have compatibility with all plugins that only use Bukkit calls, although features may not be implemented in Glowstone, yet.
 
 Soon, you will be able to vote on plugins you want to work with Glowstone and find out workarounds through the Glowstone website.
