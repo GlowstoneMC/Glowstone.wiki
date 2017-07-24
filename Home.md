@@ -27,6 +27,7 @@ If you need help with something or if the wiki can't answer your question, you c
 * [PaperSpigot Plugins](https://aquifermc.org/resources/categories/server-plugins.2/?order=download_count)
 
 ## Contributing
+* [Contributor License Agreement](https://beta.glowstone.net/cla)
 * [[How to Help]]
 * [[Setting Up Tips]]
 * [[To-Do List]]
