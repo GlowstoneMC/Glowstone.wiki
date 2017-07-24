@@ -3,11 +3,12 @@ This page describes the process used by Glowstone PR handlers and contributors t
 **How the process is meant to go:**
 
 1. A PR is opened according to the guidelines in [[Contributing]].
-2. The PR is assigned to one of the PR handlers (self-assigned or by a higher up).
-3. The assigned handler and other community members provide feedback on the PR.
-4. More commits are pushed to the PR as work is done.
-5. Eventually, the submitter and the handler/community seem to agree the PR is complete.
-7. A maintainer gives their approval and squahes and then merges the PR.
+1. The [Contributor License Agreement](https://github.com/GlowstoneMC/Glowstone/wiki/PR-Handling) is signed if it hasn't been already.
+1. The PR is assigned to one of the PR handlers (self-assigned or by a higher up).
+1. The assigned handler and other community members provide feedback on the PR.
+1. More commits are pushed to the PR as work is done.
+1. Eventually, the submitter and the handler/community seem to agree the PR is complete.
+1. A maintainer gives their approval and squahes and then merges the PR.
 
 **How "work in progress" PRs get reviewed:**
 
