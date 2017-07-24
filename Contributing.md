@@ -10,6 +10,7 @@ Quick Guide
 4. Write code addressing your feature or bug.
 5. Commit your change according to the [committing guidelines](#committing-your-changes).
 6. Push your branch and submit a pull request.
+7. Sign the [Contributor License Agreement](https://beta.glowstone.net/cla) if you haven't already.
 
 Getting Started
 ---------------
