@@ -20,7 +20,7 @@ If you need help with something or if the wiki can't answer your question, you c
 * [[Server icon]]
 
 ## Downloads
-* [Download](https://bamboo.gserv.me/browse/GSPP-SRV/latest/artifact/shared/Version-Independent-Server-JAR/glowstone.jar)
+* [Downloads](https://beta.glowstone.net/#downloads)
 * [Changelog](https://github.com/GlowstoneMC/Glowstone/commits/master)
 * [Bukkit Plugins](https://dev.bukkit.org/categories/)
 * [Spigot Plugins](https://www.spigotmc.org/resources/categories/bukkit.4/?order=download_count)
