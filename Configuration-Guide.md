@@ -15,6 +15,7 @@ The `glowstone.yml` file allows you to edit your server settings. It can be foun
 <tr><td>shutdown-message</td><td>string</td><td>Server shutting down.</td><td>The message used to kick players when the server stops.</td></tr>
 <tr><td>allow-client-mods</td><td>boolean</td><td>true</td><td>Tell Forge clients whether or not the server allows for client mods.</td></tr>
 <tr><td>snooper-enabled</td><td>boolean</td><td>false</td><td>Whether Minecraft stats reporting is enabled. Currently not implemented.</td></tr>
+<tr><td>prevent-proxy-connections</td><td>boolean</td><td>true</td><td>Whether the server should verify that the same IP that is used for connecting to the server is also used for authenticating with the Mojang servers.</td></tr>
 </table>
 
 ## console
