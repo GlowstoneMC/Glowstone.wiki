@@ -1,4 +1,4 @@
-Manipulating NBT
+NBT
 ==========
 
 [NBT](https://minecraft.gamepedia.com/NBT) is a binary tag format used to save information about items, block states and entities in Minecraft. Each one of these can be saved and read from a root NBT compound (`CompoundTag`), which is essentially a map with different tags inside of it. The supported tags to save information are:
@@ -12,7 +12,7 @@ Manipulating NBT
 In Glowstone, these tags are implemented in the `net.glowstone.util.nbt` package and extend the [`Tag`](https://glowstone.net/jd/glowstone/net/glowstone/util/nbt/Tag.html) class. There is no NBT API in the Bukkit API or its forks, so you must add the Glowstone server as a dependency directly to manipulate NBT tags. Note that we do not ensure backwards-compatibility when using Glowstone as a dependency.
 
 
-# Entities
+## Entities
 To save or load an Entity from an NBT Compound, you can use the following methods:
 
 **Saving (writing)**
