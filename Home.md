@@ -30,7 +30,6 @@ If you need help with something or if the wiki can't answer your question, you c
 * [Contributor License Agreement](https://beta.glowstone.net/cla)
 * [[How to Help]]
 * [[Setting Up Tips]]
-* [[To-Do List]]
 * [[Contributing]]
 * [[Code Style]]
 * [Contribution Policy](https://github.com/GlowstoneMC/Glowstone/blob/master/.github/CONTRIBUTING.md)
