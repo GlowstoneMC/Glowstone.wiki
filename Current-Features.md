@@ -1,3 +1,5 @@
+*Warning: This list is probably severely outdated.*
+
 ### List of features
 
 * Items
