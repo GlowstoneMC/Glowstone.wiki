@@ -94,3 +94,7 @@ In the past, we have worked with Sponge's team to support the Sponge API on Glow
 ### Support for Minecraft Pocket Edition
 
 At this time, we simply do not have the time and resources to work on a Pocket Edition port for Glowstone, and we would rather focus our work on the PC version. Some third-party projects (like [ProtocolSupport](https://github.com/ProtocolSupport/ProtocolSupport/tree/mcpenew)) are currently working on this kind of support on Bukkit platforms.
+
+### I used the same seed on [Platform], but Glowstone's world looks different
+
+Because our terrain generator was made from scratch, using the same seed as with another platform will not generate the same terrain (and may actually be completely different!) This is an expected caveat from a from-scratch implementation, because of how randomization works.
