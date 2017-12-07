@@ -37,6 +37,7 @@ If you need help with something or if the wiki can't answer your question, you c
 * [[Release Process]]
 
 ## Glowstone Documentation
+* [[Javadocs]]
 * [[Item type system]]
 * [[Creating custom entities]]
 * [[Manipulating NBT]]
