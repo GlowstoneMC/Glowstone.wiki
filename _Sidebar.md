@@ -27,6 +27,7 @@ Contributing:
 
 Documentation:
 
+* [[Javadocs]]
 * [[Creating custom entities]]
 * [[Item type system]]
 * [[Manipulating NBT]]
