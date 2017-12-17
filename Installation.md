@@ -17,7 +17,7 @@ For more details, see [this guide](https://gist.github.com/johan/10590467).
 
 ## Install Glowstone
 
-1. Download the latest build of [Glowstone](https://circleci.com/api/v1.1/project/github/GlowstoneMC/Glowstone/latest/artifacts/0/$CIRCLE_ARTIFACTS/glowstone.jar).
+1. Download the latest build of [Glowstone](https://glowstone.net/#downloads).
 2. Move the jar file to your server folder. If you drop and run the jar in your current server folder, it will automatically migrate most settings to Glowstone.
 
 ### Windows
