@@ -22,7 +22,7 @@ The `glowstone.yml` file allows you to edit your server settings. It can be foun
 <table>
 <tr><th>Key</th><th>Type</th><th>Default</th><th>Description</th></tr>
 <tr><td>use-jline</td><td>boolean</td><td>true</td><td>Whether the fancy console is enabled. Disable if you're having console problems.</td></tr>
-<tr><td>prompt</td><td>string</td><td>'>'</td><td>The console prompt that appear before the input field</td></tr>
+<tr><td>prompt</td><td>string</td><td>'>'</td><td>The console prompt that appears before the input field</td></tr>
 <tr><td>date-format</td><td>string</td><td>HH:mm:ss</td><td>How the time and date are displayed within the console.</td></tr>
 <tr><td>log-date-format</td><td>string</td><td>yyyy/MM/dd HH:mm:ss</td><td>How the time and date are logged in the log files.</td></tr>
 </table>
