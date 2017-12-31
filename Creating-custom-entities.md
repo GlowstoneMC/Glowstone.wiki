@@ -150,7 +150,7 @@ World world = [...];
 Location location = [...];
 
 GlowWorld gWorld = (GlowWorld) world; // cast your world to the implementation
-CustomSheep entity = (CustomSheep) gWorld.spawn(location, CustomSheep.class, CreatureSpawnEvent.SpawnReason.CUSTOM); // use the GlowWorld#spawn(location, class, spawnReason) method to spawn custom entities
+CustomSheep entity = (CustomSheep) gWorld.spawnCustomEntity(location, "custom_sheep"); // use the GlowWorld#spawnCustomEntity(location, entityId) method to spawn custom entities
 ```
 
 ## Entity AI
