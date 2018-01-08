@@ -34,7 +34,6 @@ If you need help with something or if the wiki can't answer your question, you c
 * [[Code Style]]
 * [Contribution Policy](https://github.com/GlowstoneMC/Glowstone/blob/master/.github/CONTRIBUTING.md)
 * [[PR Handling]]
-* [[Release Process]]
 
 ## Glowstone Documentation
 * [[Javadocs]]
