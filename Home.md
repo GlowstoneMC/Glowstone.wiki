@@ -27,12 +27,12 @@ If you need help with something or if the wiki can't answer your question, you c
 * [PaperSpigot Plugins](https://aquifermc.org/resources/categories/server-plugins.2/?order=download_count)
 
 ## Contributing
-* [Contributor License Agreement](https://beta.glowstone.net/cla)
+* [Contributor License Agreement](https://glowstone.net/cla)
 * [[How to Help]]
 * [[Setting Up Tips]]
 * [[Contributing]]
 * [[Code Style]]
-* [Contribution Policy](https://github.com/GlowstoneMC/Glowstone/blob/master/.github/CONTRIBUTING.md)
+* [Contribution Policy](https://github.com/GlowstoneMC/Glowstone/blob/dev/.github/CONTRIBUTING.md)
 * [[PR Handling]]
 
 ## Glowstone Documentation
