@@ -21,7 +21,7 @@ Contributing:
 * [[Setting Up Tips]]
 * [[Contributing]]
 * [[Code Style]]
-* [Contribution Policy](https://github.com/GlowstoneMC/Glowstone/blob/master/.github/CONTRIBUTING.md)
+* [Contribution Policy](https://github.com/GlowstoneMC/Glowstone/blob/dev/.github/CONTRIBUTING.md)
 * [[PR Handling]]
 
 Documentation:
