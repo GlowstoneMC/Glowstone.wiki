@@ -11,6 +11,7 @@ This page documents code style guidelines. For general contributing guidelines, 
 * Avoid nested code structures.
 * All files must end with a new line.
 * No wildcard imports.
+* Lines should not exceed a length of 100 characters.
 
 # Javadoc Guidelines
 * `@Override` methods should not have docs. They inherit their parent's docs.
