@@ -13,6 +13,12 @@ This page documents code style guidelines. For general contributing guidelines, 
 * No wildcard imports.
 * Lines should not exceed a length of 100 characters.
 
+To validate the code style in your branch, run the Maven checkstyle plugin (see below). This is also run automatically when you build the project.
+
+```
+mvn checkstyle:checkstyle
+```
+
 # Javadoc Guidelines
 * `@Override` methods should not have docs. They inherit their parent's docs.
 * Public and protected methods on public classes should have docs.
