@@ -1,17 +1,17 @@
 This page documents code style guidelines. For general contributing guidelines, see [[Contributing]].
 
 # Code Guidelines
-* Generally, follow [Google style guidelines](https://google.github.io/styleguide/javaguide.html).
 * The indentation should solely consist of 4 spaces instead of tabs.
 * No trailing whitespaces for code lines, comments or configuration files.
 * No CRLF line endings, only LF is allowed.
-  * For Windows-based machines, you can configure Git to do this for your by running `git config --global core.autocrlf true`.
+  * For Windows-based machines, you can configure Git to do this for your by running `git config --global core.autocrlf true`. The GitHub app does this automatically.
   * If you're running a Linux or macOS, you should run `git config --global core.autocrlf input` instead.
   * For more information about line feeds, see [this article](http://adaptivepatchwork.com/2012/03/01/mind-the-end-of-your-line/).
 * Avoid nested code structures.
 * All files must end with a new line.
 * No wildcard imports.
 * Lines should not exceed a length of 100 characters.
+* Generally, follow [Google style guidelines](https://google.github.io/styleguide/javaguide.html). The above are based on an old version of those guidelines.
 
 To validate the code style in your branch, run the Maven checkstyle plugin (see below). This is also run automatically when you build the project.
 
