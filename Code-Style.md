@@ -14,7 +14,7 @@ Generally, follow [Google style guidelines](https://google.github.io/styleguide/
   * For more information about line feeds, see [this article](http://adaptivepatchwork.com/2012/03/01/mind-the-end-of-your-line/).
 * All files must end with a newline.
 * Avoid nested code structures. For example:
-  ```
+  ```java
   void example() {
       if (!foo()) {
           return;
@@ -29,7 +29,7 @@ Generally, follow [Google style guidelines](https://google.github.io/styleguide/
   }
   ```
   is preferred over
-  ```
+  ```java
   void example() {
       if (foo()) {
           Bar bar = bar();
@@ -42,6 +42,7 @@ Generally, follow [Google style guidelines](https://google.github.io/styleguide/
           }
       }
   }
+  ```
 
 ## Javadoc Guidelines
 * Private methods must have docs when their function is non-obvious.
