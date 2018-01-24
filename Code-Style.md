@@ -23,7 +23,9 @@ Generally, follow [Google style guidelines](https://google.github.io/styleguide/
       y();
       z();
   }
-  ``` is preferred over ```
+  ```
+  is preferred over
+  ```
   void example() {
       if (foo()) {
           x();
