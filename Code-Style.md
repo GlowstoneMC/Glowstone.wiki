@@ -13,7 +13,7 @@ This page documents code style guidelines. For general contributing guidelines, 
 * Lines should not exceed a length of 100 characters.
 * Generally, follow [Google style guidelines](https://google.github.io/styleguide/javaguide.html). The above are based on an old version of those guidelines.
 
-To validate the code style in your branch, run the Maven checkstyle plugin (see below). This is also run automatically when you build the project.
+To validate the code style in your branch, run the Maven checkstyle plugin (see below). This is also executed automatically when you build the project.
 
 ```
 mvn checkstyle:checkstyle
