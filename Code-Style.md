@@ -13,7 +13,24 @@ Generally, follow [Google style guidelines](https://google.github.io/styleguide/
   * If you're running a Linux or macOS, you should run `git config --global core.autocrlf input` instead.
   * For more information about line feeds, see [this article](http://adaptivepatchwork.com/2012/03/01/mind-the-end-of-your-line/).
 * All files must end with a newline.
-* Avoid nested code structures.
+* Avoid nested code structures. For example:
+  ```
+  void example() {
+      if (!foo()) {
+          return;
+      }
+      x();
+      y();
+      z();
+  }
+  ``` is preferred over ```
+  void example() {
+      if (foo()) {
+          x();
+          y();
+          z();
+      }
+  }
 
 ## Javadoc Guidelines
 * Private methods must have docs when their function is non-obvious.
