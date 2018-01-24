@@ -19,6 +19,10 @@ Generally, follow [Google style guidelines](https://google.github.io/styleguide/
       if (!foo()) {
           return;
       }
+      Bar bar = bar();
+      if (bar == null || bar.foo()) {
+          return;
+      }
       x();
       y();
       z();
@@ -28,9 +32,14 @@ Generally, follow [Google style guidelines](https://google.github.io/styleguide/
   ```
   void example() {
       if (foo()) {
-          x();
-          y();
-          z();
+          Bar bar = bar();
+          if (bar != null) {
+              if (!bar.foo()) {
+                  x();
+                  y();
+                  z();
+              }
+          }
       }
   }
 
