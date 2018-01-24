@@ -5,7 +5,7 @@ This page documents code style guidelines. For general contributing guidelines, 
 Generally, follow [Google style guidelines](https://google.github.io/styleguide/javaguide.html). However, there are a few exceptions/additions:
 
 ## Code Guidelines
-* The indentation must solely consist of 4 spaces.
+* The indentation must solely consist of 4 spaces. The continuation indent is 8 spaces, except for array literals; in other words, the indentation is usually twice what it would be under current Google style.
 * No trailing whitespaces for code lines, comments or configuration files.
 * No CRLF line endings, only LF is allowed.
   * For Windows-based machines, you can configure Git to do this for your by running `git config --global core.autocrlf true`. The GitHub app does this automatically.
