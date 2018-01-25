@@ -33,3 +33,6 @@ Documentation:
 * **Glowstone Internals**
   * [[Item type system]]
   * [[Manipulating NBT]]
+  * [[Implementing an Entity]]
+  * [[Implementing Blocks and Items]]
+  * [[Networking]]
