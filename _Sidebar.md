@@ -26,7 +26,10 @@ Contributing:
 
 Documentation:
 
-* [[Javadocs]]
-* [[Creating custom entities]]
-* [[Item type system]]
-* [[Manipulating NBT]]
+* **Plugin Reference**
+  * [[Javadocs]]
+  * [[Creating custom entities]]
+
+* **Glowstone Internals**
+  * [[Item type system]]
+  * [[Manipulating NBT]]
