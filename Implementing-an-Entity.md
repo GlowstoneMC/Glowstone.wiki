@@ -77,7 +77,7 @@ public void save(GlowLemur entity, CompoundTag tag) {
 }
 ```
 
-With the *Data Values* documentation in hand (or in another tab), you can start implementing the storage fields by using the `tag.getX` methods in the load method, and `tag.putX` methods in the save method.
+With the *Data Values* documentation in hand (or in another tab), you can start implementing the storage fields by using the `tag.getX` methods in the load method, and `tag.putX` methods in the save method. More info can be found in the [[Manipulating NBT]] page.
 
 ## Additional Information
 
