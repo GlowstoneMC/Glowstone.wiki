@@ -68,6 +68,7 @@ Used to choose how the default worlds are configured. For advanced world configu
 <tr><td>plugins</td><td>string</td><td>plugins</td><td>The plugins directory relative to server root.</td></tr>
 <tr><td>update</td><td>string</td><td>update</td><td>The directory relative to 'plugins' to copy updates from on startup.</td></tr>
 <tr><td>worlds</td><td>string</td><td>worlds</td><td>The world container relative to server root.</td>
+<tr><td>libraries</td><td>string</td><td>lib</td><td>The libraries directory relative to server root.</td>
 </table>
 
 ## files
@@ -82,16 +83,22 @@ All files are relative to the config directory.
 ## advanced
 Advanced server configuration options.
 <table>
-<tr><th>Key</th><th>Type</th><th>Default</th><th>Description</th></tr>
-<tr><td>connection-throttle</td><td>integer</td><td>4000</td><td>Time in milliseconds a client must wait before reconnecting.</td><tr>
-<tr><td>idle-timeout</td><td>integer</td><td>0</td><td>How long until an AFK player is kicked (0 for never).</td></tr>
-<tr><td>warn-on-overload</td><td>boolean</td><td>true</td><td>Whether to show warnings if the server is overloaded.</td></tr>
-<tr><td>exact-login-location</td><td>boolean</td><td>false</td><td>Whether to skip fixing block collisions on player login.</td></tr>
-<tr><td>plugin-profiling</td><td>boolean</td><td>false</td><td>Whether the /timings command is enabled.</td></tr>
-<tr><td>deprecated-verbose</td><td>true, false, default</td><td>false</td><td>Whether to always, never, or only sometimes show deprecation warnings for plugins.</td></tr>
-<tr><td>compression-threshold</td><td>integer</td><td>256</td><td>The minimum packet size to compress. -1 to disable, 0 to compress everything.</td></tr>
-<tr><td>proxy-support</td><td>boolean</td><td>false</td><td>Whether proxy (e.g. BungeeCord) support is enabled, granting access to the real IP and UUID of proxied players. Requires the proxy to be configured correctly.</tr></td>
-<tr><td>player-sample-count</td><td>integer</td><td>12</td><td>How many online players are shown in the server list.</tr></td>
+<tr><th colspan="2">Key</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr><td colspan="2">connection-throttle</td><td>integer</td><td>4000</td><td>Time in milliseconds a client must wait before reconnecting.</td><tr>
+<tr><td colspan="2">idle-timeout</td><td>integer</td><td>0</td><td>How long until an AFK player is kicked (0 for never).</td></tr>
+<tr><td colspan="2">warn-on-overload</td><td>boolean</td><td>true</td><td>Whether to show warnings if the server is overloaded.</td></tr>
+<tr><td colspan="2">exact-login-location</td><td>boolean</td><td>false</td><td>Whether to skip fixing block collisions on player login.</td></tr>
+<tr><td colspan="2">plugin-profiling</td><td>boolean</td><td>false</td><td>Whether the /timings command is enabled.</td></tr>
+<tr><td colspan="2">deprecated-verbose</td><td>true, false, default</td><td>false</td><td>Whether to always, never, or only sometimes show deprecation warnings for plugins.</td></tr>
+<tr><td colspan="2">compression-threshold</td><td>integer</td><td>256</td><td>The minimum packet size to compress. -1 to disable, 0 to compress everything.</td></tr>
+<tr><td colspan="2">proxy-support</td><td>boolean</td><td>false</td><td>Whether proxy (e.g. BungeeCord) support is enabled, granting access to the real IP and UUID of proxied players. Requires the proxy to be configured correctly.</tr></td>
+<tr><td colspan="2">player-sample-count</td><td>integer</td><td>12</td><td>How many online players are shown in the server list.</tr></td>
+<tr><td rowspan="2">graphics-compute</td><td>enable</td><td>boolean</td><td>false</td><td>Whether GPU-based computations are enabled.</td></tr><tr><td>use-any-device</td><td>boolean</td><td>false</td><td>Whether any device can be used for OpenCL computations.</td></tr>
+<tr><td rowspan="2">region-file</td><td>cache-size</td><td>integer</td><td>256</td><td>The region file cache size, in MB.</td></tr><tr><td>compression</td><td>boolean</td><td>true</td><td>Whether region files should be compressed.</td></tr>
+<tr><td colspan="2">profile-lookup-timeout</td><td>integer</td><td>12</td><td>Timeout for Mojang profile lookups, in seconds.</td></tr>
+<tr><td colspan="2">library-checksum-validation</td><td>boolean</td><td>true</td><td>Whether downloaded libraries should be validated using their checksum.</td></tr>
+<tr><td colspan="2">library-repository-url</td><td>string</td><td>https://repo.glowstone.net/service/local/repositories/central/content/</td><td>The repository URL to download libraries from.</td></tr>
+<tr><td colspan="2">suggest-player-name-when-null-tab-completions</td><td>boolean</td><td>true</td><td>Checks if player names should be suggested when a command returns null as their tab completion result.</td></tr>
 </table>
 
 ## extras
