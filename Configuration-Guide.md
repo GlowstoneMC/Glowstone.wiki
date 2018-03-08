@@ -13,7 +13,7 @@ The `glowstone.yml` file allows you to edit your server settings. It can be foun
  - [extras](#extras)
  - [creatures](#creatures)
  - [database](#database)
- - libraries
+ - [libraries](#libraries)
 ### [worlds.yml](#worldsyml-1)
 
 
@@ -136,6 +136,20 @@ Used to control mob spawn limits. Currently not implemented.
 
 ## database
 Used to control the database engine used by some plugins. Glowstone now includes MySQL/SQLite by default.
+
+## libraries
+The `libraries` section is a list of objects representing information about libraries to download on server startup. Libraries are downloaded from a Maven repository defined in the `advanced.library-repository-url` setting. Each file is downloaded from the location defined using the format: `{library-repository-url}/{group-id}/{artifact-id}/{version}.jar`
+
+Each element of the list is defined using this format:
+
+<table>
+<tr><th colspan="2">Key</th><th>Type</th><th>Description</th></tr>
+<tr><td colspan="2">group-id</td><td>string</td><td>The group ID of the library.</td></tr>
+<tr><td colspan="2">artifact-id</td><td>string</td><td>The artifact ID of the library.</td></tr>
+<tr><td colspan="2">version</td><td>string</td><td>The version of the library.</td></tr>
+<tr><td rowspan="2">checksum (optional)</td><td>type</td><td>string (sha1 or md5)</td><td>The checksum algorithm of the checksum. Only SHA-1 and MD5 are supported.</td></tr>
+<tr><td>value</td><td>string</td><td>The checksum of the library.</td></tr>
+</table>
 
 # worlds.yml
 This is used to customize the terrain generation and other world specific settings that don't belong in the main configuration file.
