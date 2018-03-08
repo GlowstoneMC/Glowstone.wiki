@@ -148,7 +148,7 @@ Each element of the list is defined using this format:
 <tr><td colspan="2">group-id</td><td>string</td><td>The group ID of the library.</td></tr>
 <tr><td colspan="2">artifact-id</td><td>string</td><td>The artifact ID of the library.</td></tr>
 <tr><td colspan="2">version</td><td>string</td><td>The version of the library.</td></tr>
-<tr><td rowspan="2">checksum (optional)</td><td>type</td><td>string (sha1 or md5)</td><td>The checksum algorithm of the checksum. Only SHA-1 and MD5 are supported.</td></tr>
+<tr><td rowspan="2">checksum (optional)</td><td>type</td><td>string (sha1 or md5)</td><td>The algorithm for the checksum. Only SHA-1 and MD5 are supported.</td></tr>
 <tr><td>value</td><td>string</td><td>The checksum of the library.</td></tr>
 </table>
 
