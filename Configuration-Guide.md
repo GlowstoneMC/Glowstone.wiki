@@ -1,4 +1,21 @@
-The `glowstone.yml` file allows you to edit your server settings. It can be found by default in the `config` directory in your server installation. 
+The `glowstone.yml` file allows you to edit your server settings. It can be found by default in the `config` directory in your server installation.
+
+## Table of Contents
+
+### [glowstone.yml](#glowstoneyml-1)
+ - [server](#server)
+ - [console](#console)
+ - [game](#game)
+ - [world](#world)
+ - [folders](#folders)
+ - [files](#files)
+ - [advanced](#advanced)
+ - [extras](#extras)
+ - [creatures](#creatures)
+ - [database](#database)
+ - libraries
+### [worlds.yml](#worldsyml-1)
+
 
 # glowstone.yml
 ## server
