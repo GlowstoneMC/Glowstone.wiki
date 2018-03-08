@@ -115,6 +115,7 @@ Advanced server configuration options.
 <tr><td colspan="2">profile-lookup-timeout</td><td>integer</td><td>12</td><td>Timeout for Mojang profile lookups, in seconds.</td></tr>
 <tr><td colspan="2">library-checksum-validation</td><td>boolean</td><td>true</td><td>Whether downloaded libraries should be validated using their checksum.</td></tr>
 <tr><td colspan="2">library-repository-url</td><td>string</td><td>https://repo.glowstone.net/service/local/repositories/central/content/</td><td>The repository URL to download libraries from.</td></tr>
+<tr><td colspan="2">library-download-attempts</td><td>integer</td><td>2</td><td>The maximum amount of attempts to download each library.</td></tr>
 <tr><td colspan="2">suggest-player-name-when-null-tab-completions</td><td>boolean</td><td>true</td><td>Checks if player names should be suggested when a command returns null as their tab completion result.</td></tr>
 </table>
 
