@@ -81,7 +81,7 @@ As a result, Glowstone development is a little slow for some people's tastes, an
 
 ### I used the same seed on [Platform], but Glowstone's world looks different
 
-Because our terrain generator was made from scratch, using the same seed as with another platform will not generate the same terrain (and may actually be completely different!) This is an expected caveat from a from-scratch implementation, because of how randomization works.
+Because our terrain generator was made from scratch, using the same seed with another platform will not generate the same terrain (and may actually be completely different!). This is an expected caveat from a from-scratch implementation, because of how pseudo-randomization works.
 
 ## Frequently asked features
 
