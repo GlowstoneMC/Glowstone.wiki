@@ -93,7 +93,7 @@ We have taken the decision not to support older versions of Minecraft. We will a
 
 ### Support for Sponge plugins
 
-In the past, we have worked with Sponge's team to support the Sponge API on Glowstone. Unfortunately, we have dropped this objective and we will likely never officially support Sponge plugins on our platform. More details on this topic can be found [here](https://forums.glowstone.net/topic/45/about-sponge).
+In the past, we have worked with [Sponge](https://www.spongepowered.org/)'s team to support the Sponge API on Glowstone. Unfortunately, we have dropped this objective and we will likely never officially support Sponge plugins on our platform. More details on this topic can be found [here](https://forums.glowstone.net/topic/45/about-sponge).
 
 ### Support for Minecraft Pocket Edition
 
