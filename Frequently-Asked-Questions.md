@@ -98,3 +98,7 @@ In the past, we have worked with [Sponge](https://www.spongepowered.org/)'s team
 ### Support for Minecraft Pocket Edition
 
 At this time, we simply do not have the time and resources to work on a Pocket Edition port for Glowstone, and we would rather focus our work on the PC version. Some third-party projects (like [ProtocolSupport](https://github.com/ProtocolSupport/ProtocolSupport/tree/mcpenew)) are currently working on this kind of support on Bukkit platforms.
+
+### Packet API / ProtocolLib support
+
+Because packets are not part of the scope of the Bukkit API, there is no Packet API implementation in Glowstone. We are faced with a decision between making our own API, or supporting an API designed by the community. [ProtocolLib](https://github.com/dmulloy2/ProtocolLib/) has been around for quite a while and has become the de-facto community standard API for packet manipulation. ProtocolLib is designed to work on multiple versions of the Vanilla server using reflection, but it does not support Glowstone networking internals. This feature has been discussed [here](https://github.com/dmulloy2/ProtocolLib/issues/308), but it may take a while before anything is functional.
