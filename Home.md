@@ -32,7 +32,7 @@ If you need help with something or if the wiki can't answer your question, you c
 * [[Setting Up Tips]]
 * [[Contributing]]
 * [[Code Style]]
-* [Contribution Policy](https://github.com/GlowstoneMC/Glowstone/blob/dev/.github/CONTRIBUTING.md)
+* [Contribution Policy](https://github.com/GlowstoneMC/Glowstone/blob/dev/docs/CONTRIBUTING.md)
 * [[PR Handling]]
 
 ## Glowstone Documentation
