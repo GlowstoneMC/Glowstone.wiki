@@ -11,4 +11,4 @@
   | [EssentialsX XMPP](https://ci.ender.zone/job/EssentialsX/628/) | 2.15.0.16 | 4.7.2018 | 2018.6.0.12512b9 | :x: | :x: | :x: | Throws a ClassNotFoundException for net.ess3.api.IEssentials. | Spigot | N/A |
   | [Multiverse-Core](https://dev.bukkit.org/projects/multiverse-core) | 2.6.0-b738 | 04.03.2019 | 2018.10.0-SNAPSHOT.a9445ff | :heavy_check_mark: | :heavy_check_mark: | N/A || Bukkit | N/A |
   | [OldCombatMechanics](https://www.spigotmc.org/resources/oldcombatmechanics-disable-1-9-hit-cooldown.19510/) | 1.6.6 | 04.03.2019 | 2018.10.0-SNAPSHOT.a9445ff | :heavy_check_mark: | N/A | :x: | | Spigot | :heavy_check_mark: |
-  | [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) | 4.4.0 | 03.03.2019 | 2018.10.0-SNAPSHOT.a9445ff | :x: | :x: | :x: | Loading error | Spigot | N/A |
+  | [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) | 4.4.0 | 03.03.2019 | 2018.10.0-SNAPSHOT.a9445ff | :x: | :x: | :x: | Loading error | Spigot | :heavy_check_mark: |
