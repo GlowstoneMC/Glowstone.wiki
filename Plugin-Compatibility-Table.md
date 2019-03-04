@@ -1,4 +1,4 @@
-> This table may be outdated.
+> This table may be not complete.
 ---
 | Name | Plugin Version | Test Date | Tested Glowstone Build | Loads | Works | Fully-compatible | Notes | Plugin Type |
 | ---- | -------------- | --------- | ---------------------- | ----- | ----- | ---------------- | ----- | ----------- |
