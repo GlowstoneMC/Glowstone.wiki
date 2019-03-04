@@ -2,6 +2,8 @@
 ---
 | Name | Plugin Version | Test Date | Tested Glowstone Build | Loads | Works | Fully-compatible | Notes | Plugin Type |
 | ---- | -------------- | --------- | ---------------------- | ----- | ----- | ---------------- | ----- | ----------- |
+  | [Bssentials](https://dev.bukkit.org/projects/bssentials) | 3.0-b2 | 04.03.2019 | 2018.10.0-SNAPSHOT.a9445ff | :heavy_check_mark: | :heavy_check_mark: | N/A | | Bukkit |
+  | [BSwear](https://dev.bukkit.org/projects/bswear/files/2613959) | 5.1.1 | 04.03.2019 | 2018.10.0-SNAPSHOT.a9445ff | :heavy_check_mark: | :heavy_check_mark: | :x: | | Bukkit |
   | [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) | 1.16.6 | 04.03.2019 | 2018.10.0-SNAPSHOT.a9445ff | :heavy_check_mark: | :heavy_check_mark: | N/A | | Spigot |
   | [EssentialsX](https://ci.ender.zone/job/EssentialsX/) | [2.16.1.0](https://ci.ender.zone/job/EssentialsX/707/) | 04.03.2019 | 2018.10.0-SNAPSHOT.a9445ff | :heavy_check_mark: | :heavy_check_mark: | N/A | | Spigot |
   | [EssentialsX AntiBuild](https://ci.ender.zone/job/EssentialsX/) | [2.16.1.0](https://ci.ender.zone/job/EssentialsX/707/) | 04.03.2019 | 2018.10.0-SNAPSHOT.a9445ff | :heavy_check_mark: | :heavy_check_mark: | N/A | | Spigot |
