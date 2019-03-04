@@ -13,6 +13,7 @@
   | [EssentialsX Protect](https://ci.ender.zone/job/EssentialsX/) | [2.16.1.0](https://ci.ender.zone/job/EssentialsX/707/) | 04.03.2019 | 2018.10.0-SNAPSHOT.a9445ff | :heavy_check_mark: | :heavy_check_mark: | N/A | | Spigot |
   | [EssentialsX Spawn](https://ci.ender.zone/job/EssentialsX/) | [2.16.1.0](https://ci.ender.zone/job/EssentialsX/707/) | 04.03.2019 | 2018.10.0-SNAPSHOT.a9445ff | :heavy_check_mark: | :heavy_check_mark: | N/A | | Spigot |
   | [EssentialsX XMPP](https://ci.ender.zone/job/EssentialsX/) | [2.16.1.0](https://ci.ender.zone/job/EssentialsX/707/) | 04.03.2019 | 2018.10.0-SNAPSHOT.a9445ff | :heavy_check_mark: | :heavy_check_mark: | N/A | | Spigot |
+  | [HubBasics](https://www.spigotmc.org/resources/hubbasics.2654/) | 6.9 | 04.03.2019 | 2018.10.0-SNAPSHOT.a9445ff | :heavy_check_mark: | N/A | :x: | | Spigot |
   | [JourneyMap Server](https://minecraft.curseforge.com/projects/journeymap-server) | [1.01](https://minecraft.curseforge.com/projects/journeymap-server/files/2292232) | 04.03.2019 | 2018.10.0-SNAPSHOT.a9445ff | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: || Bukkit, Spigot |
   | [LegendChat](https://dev.bukkit.org/projects/legendchat) | 1.1.5 | 04.03.2019 | 2018.10.0-SNAPSHOT.a9445ff | :x: | :x: | :x: | Loading error | Bukkit |
   | [MassiveCore](https://www.spigotmc.org/resources/massivecore.1901/) | 2.14.0 | 04.03.2019 | 2018.10.0-SNAPSHOT.a9445ff | :x: | :x: | :x: | Loading error | Spigot |
