@@ -22,7 +22,10 @@
   | [Multiverse-Core](https://dev.bukkit.org/projects/multiverse-core) | [2.6.0-b738](https://ci.onarandombox.com/job/Multiverse-Core/738/) | 04.03.2019 | 2018.10.0-SNAPSHOT.a9445ff | :heavy_check_mark: | :heavy_check_mark: | N/A | | Bukkit | 1.12.2 |
   | [OldCombatMechanics](https://www.spigotmc.org/resources/oldcombatmechanics-disable-1-9-hit-cooldown.19510/) | 1.6.6 | 04.03.2019 | 2018.10.0-SNAPSHOT.a9445ff | :heavy_check_mark: | N/A | :x: | | Spigot | 1.12.2 |
   | [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) | 4.4.0 | 03.03.2019 | 2018.10.0-SNAPSHOT.a9445ff | :x: | :x: | :x: | Loading error | Spigot | 1.12.2 |
-  | [ProtocolSupport]() | Build 365 | 06.03.2019 | 2018.10.0-SNAPSHOT.f8938f8 | :x: | :x: | :x: | Unsupported server implementation type | Spigot | 1.12.2 |
+  | [ProtocolSupport](https://www.spigotmc.org/resources/protocolsupport.7201/) | Build 365 | 06.03.2019 | 2018.10.0-SNAPSHOT.f8938f8 | :x: | :x: | :x: | Unsupported server implementation type | Spigot | 1.12.2 |
   | [PermissionsEx](https://dev.bukkit.org/projects/permissionsex) | 1.23.4 | 04.03.2019 | 2018.10.0-SNAPSHOT.a9445ff | :heavy_check_mark: | :heavy_check_mark: | N/A | | Bukkit | 1.12.2 |
   | [Ships](https://dev.bukkit.org/projects/ships) | 5.0.1.14 | 04.03.2019 | 2018.10.0-SNAPSHOT.a9445ff | :heavy_check_mark: | N/A | N/A | | Bukkit | 1.12.2 |
   | [Statz](https://www.spigotmc.org/resources/statz.25969/) | 1.5.3 | 04.03.2019 | 2018.10.0-SNAPSHOT.a9445ff | :x: | :x: | :x: | Loading error | Spigot | 1.12.2 |
+  | [ViaBackwards](https://www.spigotmc.org/resources/viabackwards.27448/) | 2.3.1 | 06.03.2019 | 2018.10.0-SNAPSHOT.f8938f8 | :heavy_check_mark: | N/A | :x: | | Spigot | 1.12.2 |
+  | [ViaRewind](https://www.spigotmc.org/resources/viarewind.52109/) | 1.3.13 | 06.03.2019 | 2018.10.0-SNAPSHOT.f8938f8 | :heavy_check_mark: | N/A | :x: | | Spigot | 1.12.2 |
+  | [ViaVersion](https://www.spigotmc.org/resources/viaversion.19254/) | 1.6.0 | 06.03.2019 | 2018.10.0-SNAPSHOT.f8938f8 | :heavy_check_mark: | :x: | :x: | | Spigot | 1.12.2 |
