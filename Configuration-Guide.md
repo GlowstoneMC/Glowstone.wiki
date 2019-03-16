@@ -1,1 +1,1 @@
-[Replaced by Glowstone docs](http://docs.glowstone.net/en/latest/Configuration_Guide/index.html)
+[Replaced by Glowstone docs](https://docs.glowstone.net/en/latest/Configuration_Guide/index.html)
