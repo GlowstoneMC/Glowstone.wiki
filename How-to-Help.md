@@ -4,7 +4,7 @@ Glowstone is in development and needs your help!
 Glowstone is written in Java and uses Google's code style guidelines. For more info, see [[Code Style]].
 
 * To get started on a new feature, either [find an issue](https://github.com/GlowstoneMC/Glowstone/issues) or [create a new one](https://github.com/GlowstoneMC/Glowstone/issues/new) describing what you're going to do. Make sure no one is working on the same thing before you start!  
-* Fork Glowstone, and if necessary, Glowkit (please link to your Glowkit PR from your Glowstone PR). **Make a new branch on your fork describing your new feature in a word or two. That way, you will be able to track multiple Pull-Requests simultaneously.** 
+* Fork Glowstone, and if necessary, Glowkit (please link to your Glowkit PR from your Glowstone PR). **Make a new branch on your fork describing your new feature in a word or two. That way, you will be able to track multiple pull requests simultaneously.** 
 * After you're done, you can submit a pull request. It will be reviewed by Glowstone's collaborators, and you'll be able to revise your code to be (almost) perfect! We might even pitch in some code. Make sure you look at your repository for incoming pull requests.
 
 Be advised that this is just a summary and you should read [[Contributing]] and [[PR Handling]].
@@ -12,8 +12,8 @@ Be advised that this is just a summary and you should read [[Contributing]] and 
 # Documentation
 We are also in need of people to document Glowstone. Small changes, like grammar and formatting are welcome on the wiki and in the code.
 
-[Project Documentation Todo](https://github.com/GlowstoneMC/Glowstone/issues/358)  
 [Code Documentation Todo](https://github.com/GlowstoneMC/Glowstone/issues/359)
+[Glowstone Docs Issues](https://github.com/GlowstoneMC/docs/issues)
 
 # Testing
 Glowstone is in development, and we need your help to make it as stable as possible!
