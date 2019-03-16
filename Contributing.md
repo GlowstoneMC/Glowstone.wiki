@@ -1,6 +1,6 @@
 Contributing to Glowstone
 =========================
-[Glowstone](https://www.glowstone.net) is a lightweight, open source Minecraft server written in Java. For those who wish to contribute, we encourage you to fork the repository and submit pull requests. Below you will find guidelines that will explain this process in further detail.
+[Glowstone](https://glowstone.net) is a lightweight, open source Minecraft server written in Java. For those who wish to contribute, we encourage you to fork the repository and submit pull requests. Below you will find guidelines that will explain this process in further detail.
 
 Quick Guide
 -----------
@@ -10,7 +10,7 @@ Quick Guide
 4. Write code addressing your feature or bug.
 5. Commit your change according to the [committing guidelines](#committing-your-changes).
 6. Push your branch and submit a pull request.
-7. Sign the [Contributor License Agreement](https://beta.glowstone.net/cla) if you haven't already.
+7. Sign the [Contributor License Agreement](https://glowstone.net/cla) if you haven't already.
 
 Getting Started
 ---------------
@@ -23,9 +23,9 @@ Getting Started
 Making Changes
 --------------
 * Create a topic branch from where you want to base your work.
-  * This is usually the master branch.
+  * This is usually the `dev` branch.
   * Name your branch something relevant to the change you are going to make.
-  * To quickly create a topic branch based on master, use `git checkout master` followed by `git checkout -b <name>`. Avoid working directly on the `master` branch.
+  * To quickly create a topic branch based on `dev`, use `git checkout dev` followed by `git checkout -b <name>`. Avoid working directly on the `dev` branch.
 * Make your best effort to meet our [[code style guidelines|Code Style]].
 * Changes should generally be future-proof and not strongly tied to details that may change in a future Minecraft version.
 * Large changes should be documented by the appropriate JavaDocs if applicable.
@@ -65,4 +65,4 @@ Additional Resources
 * [General GitHub documentation](http://help.github.com/)
 * [GitHub pull request documentation](http://help.github.com/send-pull-requests/)
 * Discord: <https://discord.gg/TFJqhsC>
-* IRC: #glowstone on EsperNet
+* IRC: `#glowstone` on EsperNet
