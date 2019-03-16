@@ -1,6 +1,6 @@
 Welcome to the Glowstone wiki! 
  
-Glowstone is a fast, customizable and compatible open source [Minecraft](https://minecraft.net/) server written in Java that supports plugins for [Bukkit](https://bukkit.org), as continued by [Spigot](https://spigotmc.org) and [Paper](https://github.com/PaperMC/Paper). Glowstone's code is completely from scratch, so some Bukkit plugins that use Mojang code will not work, though. 
+Glowstone is a fast, customizable and compatible open source [Minecraft](https://minecraft.net/) server written in Java that supports plugins for [Bukkit](https://bukkit.org), as continued by [Spigot](https://spigotmc.org) and [Paper](https://papermc.io/). Glowstone's code is completely from scratch, so some Bukkit plugins that use Mojang code will not work, though. 
 
 This wiki documents Glowstone for server owners and developers. If you are someone that plays on a server powered by Glowstone, you may find [our website](https://glowstone.net) more interesting.
 
@@ -24,7 +24,7 @@ If you need help with something or if the wiki can't answer your question, you c
 * [Changelog](https://github.com/GlowstoneMC/Glowstone/commits/dev)
 * [Bukkit Plugins](https://dev.bukkit.org/bukkit-plugins)
 * [Spigot Plugins](https://www.spigotmc.org/resources/categories/bukkit.4/?order=download_count)
-* [PaperSpigot Plugins](https://aquifermc.org/resources/categories/server-plugins.2/?order=download_count)
+* [Paper Plugins](https://papermc.io/forums/c/plugin-releases/paper)
 
 ## Contributing
 * [Contributor License Agreement](https://glowstone.net/cla)
