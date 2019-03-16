@@ -4,6 +4,8 @@
 
 In general, Glowstone should have compatibility with all plugins that only use Bukkit calls, although features may not be implemented in Glowstone, yet.
 
-Soon, you will be able to vote on plugins you want to work with Glowstone and find out workarounds through the Glowstone website.
+Soon, you will be able to vote on plugins you want to work with Glowstone and find out workarounds through the Glowstone website, powered by Shine.
 
-[Here](https://github.com/GlowstoneMC/Glowstone/wiki/Plugin-Compatibility-Table) is a compatibility table of plugins.
+In the meantime, you can view a plugin compatibility table [on Airtable](https://airtable.com/shrJ8ValYIyktzbLn).
+
+[Submit here](https://airtable.com/shrRF0w9ojlF8poEk)
