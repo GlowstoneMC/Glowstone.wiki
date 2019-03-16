@@ -3,7 +3,7 @@ This page describes the process used by Glowstone PR handlers and contributors t
 **How the process is meant to go:**
 
 1. A PR is opened according to the guidelines in [[Contributing]].
-1. The [Contributor License Agreement](https://beta.glowstone.net/cla) is signed if it hasn't been already.
+1. The [Contributor License Agreement](https://glowstone.net/cla) is signed if it hasn't been already.
 1. The PR is assigned to one of the PR handlers (self-assigned or by a higher up).
 1. The assigned handler and other community members provide feedback on the PR.
 1. More commits are pushed to the PR as work is done.
