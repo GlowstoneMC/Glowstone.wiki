@@ -7,7 +7,7 @@ Just add to the VM options / parameters the parameter `-Djline.terminal=jline.Un
 
 ## Java
 
-Glowstone requires Java 8 update 101 or later. We recently added support for developing/building on up to Java 1.11!
+Glowstone requires Java 8 update 101 or later. We also have support for developing/building on up to Java 1.11.
 
 ## Lombok
 Glowstone uses [Lombok](https://projectlombok.org/download.html), a pre-processor for its code. If you are using an IDE, such as Eclipse or IntelliJ IDEA, you will need to install a Lombok plugin.
