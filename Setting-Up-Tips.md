@@ -14,7 +14,7 @@ The permission structure for the files is as follows:
  * Files have the permission 644
 
 ## Maven
-[Maven 3.x.x](https://maven.apache.org/download.cgi) must be used. Earlier versions will fail.
+[Maven 3.3.9 or later](https://maven.apache.org/download.cgi) must be used. Earlier versions will fail.
 
 ## Code Style
 Please make sure to read up on the [[Code Style]].
