@@ -2,14 +2,14 @@
 
 Getting Started:
 
-* [[Installation]]
-* [[Why Glowstone]]
+* [Installation](https://docs.glowstone.net/en/latest/Getting_Started/install_java.html)
+* [Why Glowstone](https://docs.glowstone.net/en/latest/About/why_glowstone.html)
 * [[Current Features]]
-* [[Frequently Asked Questions]]
+* [Frequently Asked Questions](https://docs.glowstone.net/en/latest/FAQ/errors.html)
 
 Using Glowstone:
 
-* [[Configuration Guide]]
+* [Configuration Guide](https://docs.glowstone.net/en/latest/Configuration_Guide/index.html)
 * [[Plugin Compatibility]]
 * [[Opening Tickets]]
 * [[Library Management]]
