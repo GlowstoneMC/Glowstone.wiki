@@ -14,6 +14,7 @@ Using Glowstone:
 * [[Opening Tickets]]
 * [[Library Management]]
 * [[Server Icon]]
+* [[Community Projects]]
 
 Contributing:
 
