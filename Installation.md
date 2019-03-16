@@ -1,1 +1,1 @@
-[Replaced by Glowstone docs](http://docs.glowstone.net/en/latest/Getting_Started/install_java.html)
+[Replaced by Glowstone docs](https://docs.glowstone.net/en/latest/Getting_Started/install_java.html)
