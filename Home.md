@@ -18,6 +18,7 @@ If you need help with something or if the wiki can't answer your question, you c
 * [[Opening Tickets]]
 * [[Library Management]]
 * [[Server Icon]]
+* [[Community Projects]]
 
 ## Downloads
 * [Downloads](https://glowstone.net/#downloads)
