@@ -7,20 +7,20 @@ This wiki documents Glowstone for server owners and developers. If you are someo
 If you need help with something or if the wiki can't answer your question, you can chat with us via [our Discord server](https://discord.gg/TFJqhsC), or if you're more of an IRC person, on `#glowstone` at Espernet.
 
 ## Getting Started
-* [[Installation]]
-* [[Why Glowstone]]
+* [Installation](http://docs.glowstone.net/en/latest/Getting_Started/install_java.html)
+* [Why Glowstone](http://docs.glowstone.net/en/latest/About/why_glowstone.html)
 * [[Current Features]]
-* [[Frequently Asked Questions]]
+* [Frequently Asked Questions](http://docs.glowstone.net/en/latest/FAQ/errors.html)
 
 ## Using Glowstone
-* [[Configuration Guide]]
+* [Configuration Guide](http://docs.glowstone.net/en/latest/Configuration_Guide/index.html)
 * [[Plugin Compatibility]]
 * [[Opening Tickets]]
 * [[Library Management]]
-* [[Server icon]]
+* [[Server Icon]]
 
 ## Downloads
-* [Downloads](https://beta.glowstone.net/#downloads)
+* [Downloads](https://glowstone.net/#downloads)
 * [Changelog](https://github.com/GlowstoneMC/Glowstone/commits/dev)
 * [Bukkit Plugins](https://dev.bukkit.org/bukkit-plugins)
 * [Spigot Plugins](https://www.spigotmc.org/resources/categories/bukkit.4/?order=download_count)
