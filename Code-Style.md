@@ -5,7 +5,7 @@ This page documents code style guidelines. For general contributing guidelines, 
 Generally, follow [Google style guidelines](https://google.github.io/styleguide/javaguide.html). However, there are a few exceptions/additions:
 
 ## Code Guidelines
-* The indentation must solely consist of 4 spaces, and 8 spaces for continuation. In other words, the indentation is usually twice what it would be under current Google style.
+* The indentation must solely consist of 4 spaces, and 4 spaces for continuation. In other words, the indentation is usually twice what it would be under current Google style.
   * For array literals, the continuation indent is only 4 spaces.
 * No trailing whitespaces for code lines, comments or configuration files.
 * No CRLF line endings, only LF is allowed.
