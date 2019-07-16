@@ -26,7 +26,7 @@ The permission structure for the files is as follows:
 ## Maven
 [Maven 3.3.9 or later](https://maven.apache.org/download.cgi) must be used. Earlier versions will fail.
 
-You must set VM flags to include `-Xss4m`. You can use the `MAVEN_OPTS` environment variable, or in IntelliJ, set Build, Execution, Deployment > Build Tools > Maven > Runner > VM Options: `-Xss=4m`.
+You must set VM flags to include `-Xss4m`. You can use the `MAVEN_OPTS` environment variable, or in IntelliJ, set Build, Execution, Deployment > Build Tools > Maven > Runner > VM Options: `-Xss4m`.
 
 ## Code Style
 Please make sure to read up on the [[Code Style]].
