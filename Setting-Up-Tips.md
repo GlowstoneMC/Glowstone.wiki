@@ -12,11 +12,21 @@ Glowstone requires Java 8 update 101 or later. We also have support for developi
 ## Lombok
 Glowstone uses [Lombok](https://projectlombok.org/download.html), a pre-processor for its code. If you are using an IDE, such as Eclipse or IntelliJ IDEA, you will need to install a Lombok plugin.
 
-* [IntelliJ Lombok plugin](https://projectlombok.org/setup/intellij)
-* [Eclipse Lombok plugin](https://projectlombok.org/setup/eclipse)
-* [Netbeans Lombok plugin](https://projectlombok.org/setup/netbeans)
-* [Visual Studio Code plugin](https://projectlombok.org/setup/vscode)
+* [IntelliJ](https://projectlombok.org/setup/intellij)
+* [Eclipse](https://projectlombok.org/setup/eclipse)
+* [Netbeans](https://projectlombok.org/setup/netbeans)
+* [Visual Studio Code](https://projectlombok.org/setup/vscode)
 * More plugins listed on the [Lombok website](https://projectlombok.org/), under Install > IDEs
+
+## Checkstyle
+We use [Checkstyle](https://checkstyle.sourceforge.io/index.html) to check and enforce our code style. If you are using an IDE, you can install a checkstyle plugin to help you conform your settings to the project's.
+
+* [IntelliJ](https://plugins.jetbrains.com/plugin/1065-checkstyle-idea)
+* [Eclipse](https://checkstyle.org/eclipse-cs/#!/)
+* [Netbeans](https://www.sickboy.cz/checkstyle/)
+* [Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=shengchen.vscode-checkstyle)
+
+* More plugins/tools listed on the [Checkstyle website](https://checkstyle.sourceforge.io/index.html#Related_Tools_Active_Tools)
 
 ## Permissions
 The permission structure for the files is as follows:
