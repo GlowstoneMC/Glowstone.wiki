@@ -25,7 +25,6 @@ We use [Checkstyle](https://checkstyle.sourceforge.io/index.html) to check and e
 * [Eclipse](https://checkstyle.org/eclipse-cs/#!/)
 * [Netbeans](https://www.sickboy.cz/checkstyle/)
 * [Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=shengchen.vscode-checkstyle)
-
 * More plugins/tools listed on the [Checkstyle website](https://checkstyle.sourceforge.io/index.html#Related_Tools_Active_Tools)
 
 ## Permissions
