@@ -10,8 +10,6 @@ Generally, follow [Google style guidelines](https://google.github.io/styleguide/
 * Import order is done by the default IntelliJ style
 * No trailing whitespaces for code lines, comments or configuration files.
 * No CRLF line endings, only LF is allowed.
-  * For Windows-based machines, you can configure Git to do this for your by running `git config --global core.autocrlf true`. The GitHub app does this automatically.
-  * If you're running a Linux or macOS, you should run `git config --global core.autocrlf input` instead.
   * For more information about line feeds, see [this article](http://adaptivepatchwork.com/2012/03/01/mind-the-end-of-your-line/).
 * All files must end with a newline.
 * Avoid nested code structures. For example:
