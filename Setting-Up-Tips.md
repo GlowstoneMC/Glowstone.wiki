@@ -5,9 +5,13 @@ This happens because of the library jline. This library thinks the console of yo
 
 Just add to the VM options / parameters the parameter `-Djline.terminal=jline.UnsupportedTerminal`. Then it should work.
 
+## IntelliJ is slow/freezes
+
+This is a bug with Gradle and the Package Search plugin. Try disabling the Package Search plugin in IntelliJ before using the project.
+
 ## Java
 
-Glowstone requires Java 8 update 101 or later. We also have support for developing/building on up to Java 1.11.
+Glowstone requires Java 8 update 101 or later. We also have support for developing/building on up to Java 17.
 
 ## Lombok
 Glowstone uses [Lombok](https://projectlombok.org/download.html), a pre-processor for its code. If you are using an IDE, such as Eclipse or IntelliJ IDEA, you will need to install a Lombok plugin.
@@ -34,8 +38,6 @@ The permission structure for the files is as follows:
 
 ## Maven
 [Maven 3.3.9 or later](https://maven.apache.org/download.cgi) must be used. Earlier versions will fail.
-
-You must set VM flags to include `-Xss4m`. You can use the `MAVEN_OPTS` environment variable, or in IntelliJ, set Build, Execution, Deployment > Build Tools > Maven > Runner > VM Options: `-Xss4m`.
 
 ## Code Style
 Please make sure to read up on the [[Code Style]].
